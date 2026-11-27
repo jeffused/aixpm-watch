@@ -9,9 +9,27 @@ description: "Strategic framing or analysis piece"
 
 *Strategic framing or analysis piece*
 
-1 edition item · 11 archive articles · [all themes](index.md)
+3 edition items · 11 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w48-bis-eib-ai-productivity-europe" data-aixpm-key="/editions/2026-w48/bis-eib-ai-productivity-europe/" data-aixpm-date="2026-11-27" data-aixpm-title="AI adoption raised European firms&#x27; productivity by about 4%, and only medium and large firms gained." markdown>
+
+**AI adoption raised European firms' productivity by about 4%, and only medium and large firms gained.** A study by economists of the Bank for International Settlements and the European Investment Bank, summarised by its authors in Confindustria's 2026 industry report, covers more than 24,000 firms over 2019–2024: adopters gained about 4% in labour productivity with no significant effect on employment, 8% for large firms, 4% for medium ones and nothing statistically significant for micro and small firms. Staff training and spending on software and data amplify the effect, by about 5.9 and 2.4 points for each additional percentage point of investment. The survey question covers big data analytics and AI, so the data largely predate generative AI assistants; the paper itself was not read. [Confindustria, Rapporto Industria 2026 (PDF), 25 Nov 2026](https://public.confindustria.it/repository/2026/11/24132224/pubblicazioni-la-manifattura-oltre-la-fabbri-Rapporto-industria-2026.pdf) · [Confindustria summary page, 25 Nov 2026](https://www.confindustria.it/pubblicazioni/la-manifattura-oltre-la-fabbrica-servizi-ia-e-clima)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#bis-eib-ai-productivity-europe) · [survey](survey.md) · [roi-chiffre](roi-chiffre.md) · [analyse](analyse.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w48-allianz-ai-dependency-loss" data-aixpm-key="/editions/2026-w48/allianz-ai-dependency-loss/" data-aixpm-date="2026-11-27" data-aixpm-title="Allianz Commercial treats a missing fallback for AI-run processes as a loss type of its own." markdown>
+
+**Allianz Commercial treats a missing fallback for AI-run processes as a loss type of its own.** Its report sorts AI exposures into four loss types; in the fourth, "AI-dependency loss", the initial event is not caused by AI, but reliance on AI-driven processes without sufficient fallback lengthens or worsens it. The example given is a large, unnamed retailer that lost its AI forecasting and inventory tools in a third-party provider's cyber outage and had to revert to paper-based warehouse processes. Allianz also counts 22 AI-related US securities class actions by August 2026, against 16 in all of 2025, largely over overstated AI capabilities; the insurer sells the cover it describes. [The Star, 22 Nov 2026](https://thestar.co.za/technology/software-and-internet/2026-11-22-allianz-commercial-report-rising-ai-litigation-and-hidden-exposures-signal-surge-in-corporate-insurance-claims/) · [Risk & Insurance, 19 Nov 2026](https://riskandinsurance.com/a-i-losses-are-just-tip-of-the-iceberg-allianz-commercial-warns/) · [Allianz Commercial release (Malay Mail wire), 19 Nov 2026](https://www.malaymail.com/news/money/mediaoutreach/2026/11/19/allianz-reported-ai-losses-understate-the-true-risk-and-are-only-the-tip-of-the-iceberg/502581)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#allianz-ai-dependency-loss) · [risque](risque.md) · [analyse](analyse.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-07-tokenmaxxing-fades-token-bills" data-aixpm-key="/editions/2026-07/tokenmaxxing-fades-token-bills/" data-aixpm-date="2026-07-31" data-aixpm-title="The corporate fad for maximising AI usage faded as bills rose without matching productivity." markdown>
 

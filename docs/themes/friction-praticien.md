@@ -9,9 +9,18 @@ description: "Practitioner friction: where AI adds work or frustration"
 
 *Practitioner friction: where AI adds work or frustration*
 
-5 edition items · 4 archive articles · [all themes](index.md)
+6 edition items · 4 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w48-anthropic-working-with-ai-report" data-aixpm-key="/editions/2026-w48/anthropic-working-with-ai-report/" data-aixpm-date="2026-11-27" data-aixpm-title="Anthropic&#x27;s customer interviews put human review of AI output as the top adoption bottleneck." markdown>
+
+**Anthropic's customer interviews put human review of AI output as the top adoption bottleneck.** For its "Working with AI" report, Anthropic ran 66 interviews at 58 US companies, all of them its own customers, covering nearly 300 AI applications: respondents report higher output or better quality for 55% of them and no business value so far for 19%. The obstacles cited most often are internal: too much AI output for humans to review (49 mentions), employee resistance (43) and required expert review and testing (42). People at two-thirds of the companies report reduced hiring because of AI, while layoffs are rare; the sample is not representative and the value ratings are self-reported. [Anthropic, 23 Nov 2026](https://www.anthropic.com/research/working-with-ai) · [The Decoder, 25 Nov 2026](https://the-decoder.com/anthropic-study-shows-the-hardest-part-of-adopting-ai-at-work-has-little-to-do-with-learning-the-tools/)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#anthropic-working-with-ai-report) · [friction-praticien](friction-praticien.md) · [change-management](change-management.md) · [transformation-workforce](transformation-workforce.md) · [survey](survey.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w46-ai-generated-project-documents" data-aixpm-key="/editions/2026-w46/ai-generated-project-documents/" data-aixpm-date="2026-11-10" data-aixpm-title="AI-generated project documents shift the review work onto the team." markdown>
 

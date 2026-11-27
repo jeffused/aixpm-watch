@@ -9,9 +9,18 @@ description: "Junior roles, entry-level hiring, how skills are built"
 
 *Junior roles, entry-level hiring, how skills are built*
 
-4 edition items · 0 archive articles · [all themes](index.md)
+5 edition items · 0 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w48-emlyon-consulting-ai-barometer" data-aixpm-key="/editions/2026-w48/emlyon-consulting-ai-barometer/" data-aixpm-date="2026-11-27" data-aixpm-title="Among French consultants, 83% have a firm AI policy but only 18% have team standards for checking AI-made deliverables." markdown>
+
+**Among French consultants, 83% have a firm AI policy but only 18% have team standards for checking AI-made deliverables.** Emlyon's first Consulting & AI barometer, first published in July and relayed this week by IT Social, surveyed 109 consultants, 98% of them in France: 72% use AI every day. Asked who benefits most from the productivity gain, 62% name the consultants themselves, 25% the clients and 13% the firm; 43% expect an "obelisk-shaped" firm within five years, with fewer juniors under a core of experts. The authors state that the panel is not representative, and the answers were collected between October 2025 and January 2026. [IT Social, 23 Nov 2026](https://itsocial.fr/metiers/metiers-articles/consultants-et-ia-le-modele-en-obelisque-fragilise-la-formation-des-experts-de-demain/) · [emlyon business school release, 2 Jul 2026](https://em-lyon.com/en/press-releases/consulting-ai-barometer)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#emlyon-consulting-ai-barometer) · [consulting-model](consulting-model.md) · [juniors](juniors.md) · [gouvernance-manquante](gouvernance-manquante.md) · [survey](survey.md) · [france](france.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w46-partners-claude-build-decks" data-aixpm-key="/editions/2026-w46/partners-claude-build-decks/" data-aixpm-date="2026-11-10" data-aixpm-title="Partners have Claude build the decks; juniors check them." markdown>
 

@@ -9,9 +9,36 @@ description: "French context"
 
 *French context*
 
-7 edition items · 24 archive articles · [all themes](index.md)
+10 edition items · 24 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w48-la-poste-ai-union-agreement" data-aixpm-key="/editions/2026-w48/la-poste-ai-union-agreement/" data-aixpm-date="2026-11-27" data-aixpm-title="La Poste writes its AI rules into an agreement with four unions." markdown>
+
+**La Poste writes its AI rules into an agreement with four unions.** Signed on 19 November with the CFDT, CGT, FO and CFE-CGC and in force from 1 December 2026 for 28 months, the agreement bars an AI tool from being the sole basis of a decision on a postal worker's appraisal, promotion, pay, assignment or discipline, puts training before any tool that deeply changes a job, and creates a joint AI and social dialogue committee that reviews significant projects. The clauses are as reported by Clubic and by the CGT, which notes that the text guarantees neither jobs nor a share of productivity gains; the signatories acknowledge that time savings cannot yet be measured reliably. [La Poste Groupe release, 23 Nov 2026](https://www.lapostegroupe.com/fr/actualite/la-poste-signe-un-accord-cadre-dedie-a-lia-pour-accompagner-sa-transformation-et-placer-lhumain-au-coeur-des-usages) · [Clubic, 23 Nov 2026](https://www.clubic.com/actualite-640651-la-poste-signe-son-premier-accord-sur-l-ia-et-l-algorithme-ne-pourra-pas-decider-a-la-place-des-postiers.html) · [CGT FAPT, 23 Nov 2026](https://cgt-fapt.fr/posts/37paw9fn4oTfwQPNrGmTsT/accord-ia-a-la-poste-ce-que-la-cgt-a-obtenu)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#la-poste-ai-union-agreement) · [gouvernance](gouvernance.md) · [change-management](change-management.md) · [corporate](corporate.md) · [france](france.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w48-amf-cac40-boards-ai" data-aixpm-key="/editions/2026-w48/amf-cac40-boards-ai/" data-aixpm-date="2026-11-27" data-aixpm-title="Half of CAC 40 boards say they have debated AI, and bonus targets tied to it are almost always met." markdown>
+
+**Half of CAC 40 boards say they have debated AI, and bonus targets tied to it are almost always met.** The AMF's 2026 corporate governance report draws on what the 34 French CAC 40 companies published in early 2026: half report a specific board discussion of AI, against 59% for cybersecurity and 41% for geopolitics. Half tie executives' annual variable pay to criteria linked to AI or cybersecurity, and the targets attached were met or exceeded in 95% of cases, which leads the regulator to ask for clearer justification when AI is cited. The study rests on companies' own disclosures, names none of them, and its pay figures blend AI and cybersecurity. [AMF release, 24 Nov 2026](https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lia-la-cybersecurite-et-la-geopolitique-ainsi-que-la-parite-dans-les-instances-de-gouvernance-au)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#amf-cac40-boards-ai) · [gouvernance](gouvernance.md) · [regulation](regulation.md) · [corporate](corporate.md) · [france](france.md) · [survey](survey.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w48-emlyon-consulting-ai-barometer" data-aixpm-key="/editions/2026-w48/emlyon-consulting-ai-barometer/" data-aixpm-date="2026-11-27" data-aixpm-title="Among French consultants, 83% have a firm AI policy but only 18% have team standards for checking AI-made deliverables." markdown>
+
+**Among French consultants, 83% have a firm AI policy but only 18% have team standards for checking AI-made deliverables.** Emlyon's first Consulting & AI barometer, first published in July and relayed this week by IT Social, surveyed 109 consultants, 98% of them in France: 72% use AI every day. Asked who benefits most from the productivity gain, 62% name the consultants themselves, 25% the clients and 13% the firm; 43% expect an "obelisk-shaped" firm within five years, with fewer juniors under a core of experts. The authors state that the panel is not representative, and the answers were collected between October 2025 and January 2026. [IT Social, 23 Nov 2026](https://itsocial.fr/metiers/metiers-articles/consultants-et-ia-le-modele-en-obelisque-fragilise-la-formation-des-experts-de-demain/) · [emlyon business school release, 2 Jul 2026](https://em-lyon.com/en/press-releases/consulting-ai-barometer)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#emlyon-consulting-ai-barometer) · [consulting-model](consulting-model.md) · [juniors](juniors.md) · [gouvernance-manquante](gouvernance-manquante.md) · [survey](survey.md) · [france](france.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w46-france-most-cautious-market" data-aixpm-key="/editions/2026-w46/france-most-cautious-market/" data-aixpm-date="2026-11-10" data-aixpm-title="France is the most cautious market on enterprise AI, and the least prepared." markdown>
 

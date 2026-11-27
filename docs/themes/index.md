@@ -18,23 +18,23 @@ Every edition item is tagged. Pick a theme to gather all the items and archive a
 - [**best-practice**](best-practice.md) — Method, pattern or playbook that worked *(8 items, 12 articles)*
 - [**knowledge-base**](knowledge-base.md) — Feeding AI real project or client context: knowledge bases, wikis, skills libraries, connectors *(4 items, 0 articles)*
 - [**outil-emergent**](outil-emergent.md) — New tool, product feature or tool comparison *(6 items, 2 articles)*
-- [**model-release**](model-release.md) — New model or model family released *(11 items, 0 articles)*
-- [**transformation-workforce**](transformation-workforce.md) — Job cuts, role redesign, delayering, staffing shifts *(9 items, 14 articles)*
-- [**juniors**](juniors.md) — Junior roles, entry-level hiring, how skills are built *(4 items, 0 articles)*
-- [**consulting-model**](consulting-model.md) — Consulting business model: pricing, fees, staffing ratios, clients doing the work themselves *(11 items, 0 articles)*
-- [**cout-cache**](cout-cache.md) — Cost of AI: token budgets, inference bills, total cost of ownership *(7 items, 4 articles)*
-- [**risque**](risque.md) — Risk signal: errors, security incidents, cognitive load, liability *(8 items, 8 articles)*
+- [**model-release**](model-release.md) — New model or model family released *(12 items, 0 articles)*
+- [**transformation-workforce**](transformation-workforce.md) — Job cuts, role redesign, delayering, staffing shifts *(10 items, 14 articles)*
+- [**juniors**](juniors.md) — Junior roles, entry-level hiring, how skills are built *(5 items, 0 articles)*
+- [**consulting-model**](consulting-model.md) — Consulting business model: pricing, fees, staffing ratios, clients doing the work themselves *(13 items, 0 articles)*
+- [**cout-cache**](cout-cache.md) — Cost of AI: token budgets, inference bills, total cost of ownership *(8 items, 4 articles)*
+- [**risque**](risque.md) — Risk signal: errors, security incidents, cognitive load, liability *(10 items, 8 articles)*
 - [**echec-deploiement**](echec-deploiement.md) — Deployment that failed or was cancelled *(1 item, 2 articles)*
 - [**rollback**](rollback.md) — Organisation actively reversing a live AI deployment *(1 item, 3 articles)*
-- [**friction-praticien**](friction-praticien.md) — Practitioner friction: where AI adds work or frustration *(5 items, 4 articles)*
-- [**gouvernance**](gouvernance.md) — AI governance in place: policy, controls, accountability *(5 items, 12 articles)*
-- [**gouvernance-manquante**](gouvernance-manquante.md) — Governance gap: rules, training or oversight missing *(5 items, 6 articles)*
-- [**regulation**](regulation.md) — Regulation and regulators acting on AI *(3 items, 0 articles)*
+- [**friction-praticien**](friction-praticien.md) — Practitioner friction: where AI adds work or frustration *(6 items, 4 articles)*
+- [**gouvernance**](gouvernance.md) — AI governance in place: policy, controls, accountability *(7 items, 12 articles)*
+- [**gouvernance-manquante**](gouvernance-manquante.md) — Governance gap: rules, training or oversight missing *(6 items, 6 articles)*
+- [**regulation**](regulation.md) — Regulation and regulators acting on AI *(5 items, 0 articles)*
 - [**shadow-ai**](shadow-ai.md) — Unapproved AI use by employees *(2 items, 0 articles)*
 - [**architecture**](architecture.md) — Technical architecture choice (sovereignty, hosting, stack) *(1 item, 7 articles)*
 - [**technique**](technique.md) — Practitioner-level enabling technique (anonymisation, data preparation) *(0 items, 1 article)*
-- [**controle-pmo**](controle-pmo.md) — PMO control instrument for AI work: metrics, audit trail, risk-register entries *(2 items, 3 articles)*
-- [**analyse**](analyse.md) — Strategic framing or analysis piece *(1 item, 11 articles)*
+- [**controle-pmo**](controle-pmo.md) — PMO control instrument for AI work: metrics, audit trail, risk-register entries *(3 items, 3 articles)*
+- [**analyse**](analyse.md) — Strategic framing or analysis piece *(3 items, 11 articles)*
 
 ## Project management activities
 
@@ -47,7 +47,7 @@ Every edition item is tagged. Pick a theme to gather all the items and archive a
 - [**meetings**](meetings.md) — Meetings, minutes, transcription *(2 items, 5 articles)*
 - [**resource-management**](resource-management.md) — Resource and capacity management *(0 items, 5 articles)*
 - [**coaching**](coaching.md) — Coaching and upskilling *(0 items, 2 articles)*
-- [**change-management**](change-management.md) — Change management *(1 item, 33 articles)*
+- [**change-management**](change-management.md) — Change management *(3 items, 33 articles)*
 - [**decision-making**](decision-making.md) — Decision-making *(0 items, 10 articles)*
 
 ## Deliverables
@@ -58,7 +58,7 @@ Every edition item is tagged. Pick a theme to gather all the items and archive a
 
 ## Confidentiality and policy
 
-- [**enabler-confidentialite**](enabler-confidentialite.md) — Client confidentiality, data leakage *(2 items, 6 articles)*
+- [**enabler-confidentialite**](enabler-confidentialite.md) — Client confidentiality, data leakage *(3 items, 6 articles)*
 - [**enabler-local-llm**](enabler-local-llm.md) — Local or on-premise models *(2 items, 4 articles)*
 - [**enabler-ai-policy**](enabler-ai-policy.md) — Corporate AI policy, allowed tools, budgets *(1 item, 5 articles)*
 - [**enabler-data-classification**](enabler-data-classification.md) — Data classification *(0 items, 2 articles)*
@@ -66,16 +66,16 @@ Every edition item is tagged. Pick a theme to gather all the items and archive a
 ## Evidence type
 
 - [**praticien**](praticien.md) — First-person practitioner account *(27 items, 34 articles)*
-- [**corporate**](corporate.md) — Named large organisation *(18 items, 47 articles)*
-- [**france**](france.md) — French context *(7 items, 24 articles)*
-- [**survey**](survey.md) — Survey or statistical data *(12 items, 0 articles)*
-- [**roi-chiffre**](roi-chiffre.md) — Concrete figure cited *(10 items, 22 articles)*
+- [**corporate**](corporate.md) — Named large organisation *(21 items, 47 articles)*
+- [**france**](france.md) — French context *(10 items, 24 articles)*
+- [**survey**](survey.md) — Survey or statistical data *(16 items, 0 articles)*
+- [**roi-chiffre**](roi-chiffre.md) — Concrete figure cited *(11 items, 22 articles)*
 - [**signal-faible**](signal-faible.md) — Contrarian or minority view *(2 items, 7 articles)*
 - [**prompt-pattern**](prompt-pattern.md) — Specific prompting technique *(1 item, 6 articles)*
 
 ## Tools
 
-- [**tool-claude**](tool-claude.md) — Claude (Anthropic) *(11 items, 0 articles)*
+- [**tool-claude**](tool-claude.md) — Claude (Anthropic) *(12 items, 0 articles)*
 - [**tool-copilot**](tool-copilot.md) — Microsoft Copilot *(4 items, 0 articles)*
-- [**tool-chatgpt**](tool-chatgpt.md) — ChatGPT / OpenAI *(7 items, 0 articles)*
+- [**tool-chatgpt**](tool-chatgpt.md) — ChatGPT / OpenAI *(8 items, 0 articles)*
 - [**tool-gemini**](tool-gemini.md) — Gemini (Google) *(4 items, 0 articles)*

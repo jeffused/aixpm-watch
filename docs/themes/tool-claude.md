@@ -9,9 +9,18 @@ description: "Claude (Anthropic)"
 
 *Claude (Anthropic)*
 
-11 edition items · 0 archive articles · [all themes](index.md)
+12 edition items · 0 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w48-claude-riemann-hypothesis-proof" data-aixpm-key="/editions/2026-w48/claude-riemann-hypothesis-proof/" data-aixpm-date="2026-11-27" data-aixpm-title="A proof of the Riemann hypothesis produced with Claude has been machine-verified." markdown>
+
+**A proof of the Riemann hypothesis produced with Claude has been machine-verified.** Anthropic mathematician Levent Alpöge published on 20 November a proof of the 1859 conjecture as 17 million lines of Lean code, developed with Claude; by his account the model supplied the key insight and left him far behind near the end. On 21 November the Lean and Mathlib community wrote: "We have full confidence that Alpöge's proof of the Riemann Hypothesis is correct." What was checked is the formal code against Mathlib's statement of the hypothesis; no human-readable version exists yet, and Alpöge plans to write one over the coming months. [Lean community blog, 21 Nov 2026](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) · [The Decoder, 21 Nov 2026](https://the-decoder.com/hours-after-anthropic-claims-a-claude-proof-of-the-riemann-hypothesis-stanford-releases-an-all-human-competing-draft/) · [The Decoder, 22 Nov 2026](https://the-decoder.com/lean-and-mathlib-community-officially-confirms-levent-alpoges-proof-of-the-riemann-hypothesis-is-correct/)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#claude-riemann-hypothesis-proof) · [tool-claude](tool-claude.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w46-partners-claude-build-decks" data-aixpm-key="/editions/2026-w46/partners-claude-build-decks/" data-aixpm-date="2026-11-10" data-aixpm-title="Partners have Claude build the decks; juniors check them." markdown>
 

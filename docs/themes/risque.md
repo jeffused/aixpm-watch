@@ -9,9 +9,27 @@ description: "Risk signal: errors, security incidents, cognitive load, liability
 
 *Risk signal: errors, security incidents, cognitive load, liability*
 
-8 edition items · 8 archive articles · [all themes](index.md)
+10 edition items · 8 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w48-ai-act-fria-draft-template" data-aixpm-key="/editions/2026-w48/ai-act-fria-draft-template/" data-aixpm-date="2026-11-27" data-aixpm-title="The Commission&#x27;s draft template for the AI Act&#x27;s fundamental rights impact assessment is open for comment until 15 January 2027." markdown>
+
+**The Commission's draft template for the AI Act's fundamental rights impact assessment is open for comment until 15 January 2027.** Certain deployers of high-risk AI systems must complete the assessment before deployment and notify the result to the market surveillance authority, an obligation that applies from 2 December 2027; volunteers can apply by 4 December 2026 to test the draft with the AI Office. According to a Journal du Net column that read the draft, it concerns public bodies and private providers of public services, credit scoring, and risk pricing in life and health insurance; each risk is rated on probability and severity on three levels, with a named responsible person and a signature. The columnist sells AI Act compliance advice, and the template itself was not opened for this edition. [European Commission, 16 Nov 2026](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act) · [Journal du Net, 25 Nov 2026](https://www.journaldunet.com/intelligence-artificielle/1559091-ia-a-haut-risque-le-formulaire-que-banques-assureurs-et-services-publics-devront-signer-est-sur-la-table/)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#ai-act-fria-draft-template) · [regulation](regulation.md) · [risque](risque.md) · [controle-pmo](controle-pmo.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w48-allianz-ai-dependency-loss" data-aixpm-key="/editions/2026-w48/allianz-ai-dependency-loss/" data-aixpm-date="2026-11-27" data-aixpm-title="Allianz Commercial treats a missing fallback for AI-run processes as a loss type of its own." markdown>
+
+**Allianz Commercial treats a missing fallback for AI-run processes as a loss type of its own.** Its report sorts AI exposures into four loss types; in the fourth, "AI-dependency loss", the initial event is not caused by AI, but reliance on AI-driven processes without sufficient fallback lengthens or worsens it. The example given is a large, unnamed retailer that lost its AI forecasting and inventory tools in a third-party provider's cyber outage and had to revert to paper-based warehouse processes. Allianz also counts 22 AI-related US securities class actions by August 2026, against 16 in all of 2025, largely over overstated AI capabilities; the insurer sells the cover it describes. [The Star, 22 Nov 2026](https://thestar.co.za/technology/software-and-internet/2026-11-22-allianz-commercial-report-rising-ai-litigation-and-hidden-exposures-signal-surge-in-corporate-insurance-claims/) · [Risk & Insurance, 19 Nov 2026](https://riskandinsurance.com/a-i-losses-are-just-tip-of-the-iceberg-allianz-commercial-warns/) · [Allianz Commercial release (Malay Mail wire), 19 Nov 2026](https://www.malaymail.com/news/money/mediaoutreach/2026/11/19/allianz-reported-ai-losses-understate-the-true-risk-and-are-only-the-tip-of-the-iceberg/502581)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#allianz-ai-dependency-loss) · [risque](risque.md) · [analyse](analyse.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-09-insurers-exclude-ai-liability" data-aixpm-key="/editions/2026-09/insurers-exclude-ai-liability/" data-aixpm-date="2026-09-30" data-aixpm-title="Insurers are starting to exclude AI from corporate liability cover." markdown>
 

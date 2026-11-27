@@ -1,6 +1,250 @@
 {
 "items": [
 {
+"edition": "2026-w48",
+"label": "Week 48 (20–27 Nov 2026)",
+"type": "weekly",
+"date": "2026-11-27",
+"id": "s1",
+"key": "/editions/2026-w48/s1/",
+"section": "summary",
+"title": "In France, La Poste signed its first AI agreement with four unions, and the AMF found that half of CAC 40 boards have debated AI while bonus targets linked to AI or cybersecurity were met in 95% of cases.",
+"text": "",
+"tags": [],
+"sources": []
+},
+{
+"edition": "2026-w48",
+"label": "Week 48 (20–27 Nov 2026)",
+"type": "weekly",
+"date": "2026-11-27",
+"id": "s2",
+"key": "/editions/2026-w48/s2/",
+"section": "summary",
+"title": "Measured evidence tempers the gains: a BIS–EIB study finds a productivity effect of about 4% that is confined to medium and large firms, and only 18% of surveyed consultants have team standards for checking AI-made deliverables.",
+"text": "",
+"tags": [],
+"sources": []
+},
+{
+"edition": "2026-w48",
+"label": "Week 48 (20–27 Nov 2026)",
+"type": "weekly",
+"date": "2026-11-27",
+"id": "s3",
+"key": "/editions/2026-w48/s3/",
+"section": "summary",
+"title": "A proof of the Riemann hypothesis produced with Claude was machine-verified, while Anthropic's own customer interviews name human review of AI output as the top obstacle to adoption.",
+"text": "",
+"tags": [],
+"sources": []
+},
+{
+"edition": "2026-w48",
+"label": "Week 48 (20–27 Nov 2026)",
+"type": "weekly",
+"date": "2026-11-27",
+"id": "la-poste-ai-union-agreement",
+"key": "/editions/2026-w48/la-poste-ai-union-agreement/",
+"section": "enterprise",
+"title": "La Poste writes its AI rules into an agreement with four unions.",
+"text": "Signed on 19 November with the CFDT, CGT, FO and CFE-CGC and in force from 1 December 2026 for 28 months, the agreement bars an AI tool from being the sole basis of a decision on a postal worker's appraisal, promotion, pay, assignment or discipline, puts training before any tool that deeply changes a job, and creates a joint AI and social dialogue committee that reviews significant projects. The clauses are as reported by Clubic and by the CGT, which notes that the text guarantees neither jobs nor a share of productivity gains; the signatories acknowledge that time savings cannot yet be measured reliably.",
+"tags": [
+"gouvernance",
+"change-management",
+"corporate",
+"france"
+],
+"sources": [
+"La Poste Groupe release",
+"Clubic",
+"CGT FAPT"
+]
+},
+{
+"edition": "2026-w48",
+"label": "Week 48 (20–27 Nov 2026)",
+"type": "weekly",
+"date": "2026-11-27",
+"id": "amf-cac40-boards-ai",
+"key": "/editions/2026-w48/amf-cac40-boards-ai/",
+"section": "enterprise",
+"title": "Half of CAC 40 boards say they have debated AI, and bonus targets tied to it are almost always met.",
+"text": "The AMF's 2026 corporate governance report draws on what the 34 French CAC 40 companies published in early 2026: half report a specific board discussion of AI, against 59% for cybersecurity and 41% for geopolitics. Half tie executives' annual variable pay to criteria linked to AI or cybersecurity, and the targets attached were met or exceeded in 95% of cases, which leads the regulator to ask for clearer justification when AI is cited. The study rests on companies' own disclosures, names none of them, and its pay figures blend AI and cybersecurity.",
+"tags": [
+"gouvernance",
+"regulation",
+"corporate",
+"france",
+"survey"
+],
+"sources": [
+"AMF release"
+]
+},
+{
+"edition": "2026-w48",
+"label": "Week 48 (20–27 Nov 2026)",
+"type": "weekly",
+"date": "2026-11-27",
+"id": "bis-eib-ai-productivity-europe",
+"key": "/editions/2026-w48/bis-eib-ai-productivity-europe/",
+"section": "enterprise",
+"title": "AI adoption raised European firms' productivity by about 4%, and only medium and large firms gained.",
+"text": "A study by economists of the Bank for International Settlements and the European Investment Bank, summarised by its authors in Confindustria's 2026 industry report, covers more than 24,000 firms over 2019–2024: adopters gained about 4% in labour productivity with no significant effect on employment, 8% for large firms, 4% for medium ones and nothing statistically significant for micro and small firms. Staff training and spending on software and data amplify the effect, by about 5.9 and 2.4 points for each additional percentage point of investment. The survey question covers big data analytics and AI, so the data largely predate generative AI assistants; the paper itself was not read.",
+"tags": [
+"survey",
+"roi-chiffre",
+"analyse"
+],
+"sources": [
+"Confindustria, Rapporto Industria 2026 (PDF)",
+"Confindustria summary page"
+]
+},
+{
+"edition": "2026-w48",
+"label": "Week 48 (20–27 Nov 2026)",
+"type": "weekly",
+"date": "2026-11-27",
+"id": "emlyon-consulting-ai-barometer",
+"key": "/editions/2026-w48/emlyon-consulting-ai-barometer/",
+"section": "consulting",
+"title": "Among French consultants, 83% have a firm AI policy but only 18% have team standards for checking AI-made deliverables.",
+"text": "Emlyon's first Consulting & AI barometer, first published in July and relayed this week by IT Social, surveyed 109 consultants, 98% of them in France: 72% use AI every day. Asked who benefits most from the productivity gain, 62% name the consultants themselves, 25% the clients and 13% the firm; 43% expect an \"obelisk-shaped\" firm within five years, with fewer juniors under a core of experts. The authors state that the panel is not representative, and the answers were collected between October 2025 and January 2026.",
+"tags": [
+"consulting-model",
+"juniors",
+"gouvernance-manquante",
+"survey",
+"france"
+],
+"sources": [
+"IT Social",
+"emlyon business school release"
+]
+},
+{
+"edition": "2026-w48",
+"label": "Week 48 (20–27 Nov 2026)",
+"type": "weekly",
+"date": "2026-11-27",
+"id": "oliver-wyman-buys-synpulse",
+"key": "/editions/2026-w48/oliver-wyman-buys-synpulse/",
+"section": "consulting",
+"title": "Oliver Wyman is buying Synpulse to add technology and AI engineering to its strategy work.",
+"text": "Marsh's management-consulting business agreed to acquire Synpulse, a technology consulting firm serving banks, insurers and wealth managers with about 1,200 employees; terms are undisclosed and closing is expected in early 2027. CEO Ted Moynihan: \"Our clients don't separate strategy from technology and execution - they need great ideas to deliver real change.\" The announcement is the companies' own, relayed by a trade outlet.",
+"tags": [
+"consulting-model",
+"corporate"
+],
+"sources": [
+"Insurance Business"
+]
+},
+{
+"edition": "2026-w48",
+"label": "Week 48 (20–27 Nov 2026)",
+"type": "weekly",
+"date": "2026-11-27",
+"id": "ai-act-fria-draft-template",
+"key": "/editions/2026-w48/ai-act-fria-draft-template/",
+"section": "pm",
+"title": "The Commission's draft template for the AI Act's fundamental rights impact assessment is open for comment until 15 January 2027.",
+"text": "Certain deployers of high-risk AI systems must complete the assessment before deployment and notify the result to the market surveillance authority, an obligation that applies from 2 December 2027; volunteers can apply by 4 December 2026 to test the draft with the AI Office. According to a Journal du Net column that read the draft, it concerns public bodies and private providers of public services, credit scoring, and risk pricing in life and health insurance; each risk is rated on probability and severity on three levels, with a named responsible person and a signature. The columnist sells AI Act compliance advice, and the template itself was not opened for this edition.",
+"tags": [
+"regulation",
+"risque",
+"controle-pmo"
+],
+"sources": [
+"European Commission",
+"Journal du Net"
+]
+},
+{
+"edition": "2026-w48",
+"label": "Week 48 (20–27 Nov 2026)",
+"type": "weekly",
+"date": "2026-11-27",
+"id": "allianz-ai-dependency-loss",
+"key": "/editions/2026-w48/allianz-ai-dependency-loss/",
+"section": "pm",
+"title": "Allianz Commercial treats a missing fallback for AI-run processes as a loss type of its own.",
+"text": "Its report sorts AI exposures into four loss types; in the fourth, \"AI-dependency loss\", the initial event is not caused by AI, but reliance on AI-driven processes without sufficient fallback lengthens or worsens it. The example given is a large, unnamed retailer that lost its AI forecasting and inventory tools in a third-party provider's cyber outage and had to revert to paper-based warehouse processes. Allianz also counts 22 AI-related US securities class actions by August 2026, against 16 in all of 2025, largely over overstated AI capabilities; the insurer sells the cover it describes.",
+"tags": [
+"risque",
+"analyse"
+],
+"sources": [
+"The Star",
+"Risk & Insurance",
+"Allianz Commercial release (Malay Mail wire)"
+]
+},
+{
+"edition": "2026-w48",
+"label": "Week 48 (20–27 Nov 2026)",
+"type": "weekly",
+"date": "2026-11-27",
+"id": "claude-riemann-hypothesis-proof",
+"key": "/editions/2026-w48/claude-riemann-hypothesis-proof/",
+"section": "novelties",
+"title": "A proof of the Riemann hypothesis produced with Claude has been machine-verified.",
+"text": "Anthropic mathematician Levent Alpöge published on 20 November a proof of the 1859 conjecture as 17 million lines of Lean code, developed with Claude; by his account the model supplied the key insight and left him far behind near the end. On 21 November the Lean and Mathlib community wrote: \"We have full confidence that Alpöge's proof of the Riemann Hypothesis is correct.\" What was checked is the formal code against Mathlib's statement of the hypothesis; no human-readable version exists yet, and Alpöge plans to write one over the coming months.",
+"tags": [
+"tool-claude"
+],
+"sources": [
+"Lean community blog",
+"The Decoder",
+"The Decoder"
+]
+},
+{
+"edition": "2026-w48",
+"label": "Week 48 (20–27 Nov 2026)",
+"type": "weekly",
+"date": "2026-11-27",
+"id": "anthropic-working-with-ai-report",
+"key": "/editions/2026-w48/anthropic-working-with-ai-report/",
+"section": "novelties",
+"title": "Anthropic's customer interviews put human review of AI output as the top adoption bottleneck.",
+"text": "For its \"Working with AI\" report, Anthropic ran 66 interviews at 58 US companies, all of them its own customers, covering nearly 300 AI applications: respondents report higher output or better quality for 55% of them and no business value so far for 19%. The obstacles cited most often are internal: too much AI output for humans to review (49 mentions), employee resistance (43) and required expert review and testing (42). People at two-thirds of the companies report reduced hiring because of AI, while layoffs are rare; the sample is not representative and the value ratings are self-reported.",
+"tags": [
+"friction-praticien",
+"change-management",
+"transformation-workforce",
+"survey"
+],
+"sources": [
+"Anthropic",
+"The Decoder"
+]
+},
+{
+"edition": "2026-w48",
+"label": "Week 48 (20–27 Nov 2026)",
+"type": "weekly",
+"date": "2026-11-27",
+"id": "openai-gpt-6-2-rollout",
+"key": "/editions/2026-w48/openai-gpt-6-2-rollout/",
+"section": "novelties",
+"title": "OpenAI rolled GPT-6.2 into ChatGPT, tightened its quotas and began testing inference it cannot read.",
+"text": "A chat-tuned GPT-6.2 Sol, from the model family released on 17 November, is now available worldwide to Plus, Pro, Business and Enterprise users; the reported gains come from OpenAI's internal tests. After OpenAI fixed a billing bug that had applied wrong discounts, users reach their limits 40% faster on GPT-6.2 Astra and 25% faster on Sol than the week before, according to an OpenAI engineer. Separately, the company is piloting \"Private Inference\" with its first enterprise customers: queries run on isolated hardware so that OpenAI cannot access the data, a claim that is the vendor's own.",
+"tags": [
+"model-release",
+"tool-chatgpt",
+"enabler-confidentialite",
+"cout-cache"
+],
+"sources": [
+"The Decoder",
+"The Decoder",
+"The Decoder"
+]
+},
+{
 "edition": "2026-w46",
 "label": "Week 46 (2–10 Nov 2026)",
 "type": "weekly",

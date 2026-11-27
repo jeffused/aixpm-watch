@@ -9,9 +9,36 @@ description: "Named large organisation"
 
 *Named large organisation*
 
-18 edition items · 47 archive articles · [all themes](index.md)
+21 edition items · 47 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w48-la-poste-ai-union-agreement" data-aixpm-key="/editions/2026-w48/la-poste-ai-union-agreement/" data-aixpm-date="2026-11-27" data-aixpm-title="La Poste writes its AI rules into an agreement with four unions." markdown>
+
+**La Poste writes its AI rules into an agreement with four unions.** Signed on 19 November with the CFDT, CGT, FO and CFE-CGC and in force from 1 December 2026 for 28 months, the agreement bars an AI tool from being the sole basis of a decision on a postal worker's appraisal, promotion, pay, assignment or discipline, puts training before any tool that deeply changes a job, and creates a joint AI and social dialogue committee that reviews significant projects. The clauses are as reported by Clubic and by the CGT, which notes that the text guarantees neither jobs nor a share of productivity gains; the signatories acknowledge that time savings cannot yet be measured reliably. [La Poste Groupe release, 23 Nov 2026](https://www.lapostegroupe.com/fr/actualite/la-poste-signe-un-accord-cadre-dedie-a-lia-pour-accompagner-sa-transformation-et-placer-lhumain-au-coeur-des-usages) · [Clubic, 23 Nov 2026](https://www.clubic.com/actualite-640651-la-poste-signe-son-premier-accord-sur-l-ia-et-l-algorithme-ne-pourra-pas-decider-a-la-place-des-postiers.html) · [CGT FAPT, 23 Nov 2026](https://cgt-fapt.fr/posts/37paw9fn4oTfwQPNrGmTsT/accord-ia-a-la-poste-ce-que-la-cgt-a-obtenu)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#la-poste-ai-union-agreement) · [gouvernance](gouvernance.md) · [change-management](change-management.md) · [corporate](corporate.md) · [france](france.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w48-amf-cac40-boards-ai" data-aixpm-key="/editions/2026-w48/amf-cac40-boards-ai/" data-aixpm-date="2026-11-27" data-aixpm-title="Half of CAC 40 boards say they have debated AI, and bonus targets tied to it are almost always met." markdown>
+
+**Half of CAC 40 boards say they have debated AI, and bonus targets tied to it are almost always met.** The AMF's 2026 corporate governance report draws on what the 34 French CAC 40 companies published in early 2026: half report a specific board discussion of AI, against 59% for cybersecurity and 41% for geopolitics. Half tie executives' annual variable pay to criteria linked to AI or cybersecurity, and the targets attached were met or exceeded in 95% of cases, which leads the regulator to ask for clearer justification when AI is cited. The study rests on companies' own disclosures, names none of them, and its pay figures blend AI and cybersecurity. [AMF release, 24 Nov 2026](https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lia-la-cybersecurite-et-la-geopolitique-ainsi-que-la-parite-dans-les-instances-de-gouvernance-au)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#amf-cac40-boards-ai) · [gouvernance](gouvernance.md) · [regulation](regulation.md) · [corporate](corporate.md) · [france](france.md) · [survey](survey.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w48-oliver-wyman-buys-synpulse" data-aixpm-key="/editions/2026-w48/oliver-wyman-buys-synpulse/" data-aixpm-date="2026-11-27" data-aixpm-title="Oliver Wyman is buying Synpulse to add technology and AI engineering to its strategy work." markdown>
+
+**Oliver Wyman is buying Synpulse to add technology and AI engineering to its strategy work.** Marsh's management-consulting business agreed to acquire Synpulse, a technology consulting firm serving banks, insurers and wealth managers with about 1,200 employees; terms are undisclosed and closing is expected in early 2027. CEO Ted Moynihan: "Our clients don't separate strategy from technology and execution - they need great ideas to deliver real change." The announcement is the companies' own, relayed by a trade outlet. [Insurance Business, 20 Nov 2026](https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/marshs-oliver-wyman-to-buy-synpulse-in-ai-consulting-push-598251.aspx)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#oliver-wyman-buys-synpulse) · [consulting-model](consulting-model.md) · [corporate](corporate.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w46-nice-qantas-cut-jobs" data-aixpm-key="/editions/2026-w46/nice-qantas-cut-jobs/" data-aixpm-date="2026-11-10" data-aixpm-title="NICE and Qantas cut jobs months after saying they would not." markdown>
 

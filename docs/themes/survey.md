@@ -9,9 +9,45 @@ description: "Survey or statistical data"
 
 *Survey or statistical data*
 
-12 edition items · 0 archive articles · [all themes](index.md)
+16 edition items · 0 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w48-amf-cac40-boards-ai" data-aixpm-key="/editions/2026-w48/amf-cac40-boards-ai/" data-aixpm-date="2026-11-27" data-aixpm-title="Half of CAC 40 boards say they have debated AI, and bonus targets tied to it are almost always met." markdown>
+
+**Half of CAC 40 boards say they have debated AI, and bonus targets tied to it are almost always met.** The AMF's 2026 corporate governance report draws on what the 34 French CAC 40 companies published in early 2026: half report a specific board discussion of AI, against 59% for cybersecurity and 41% for geopolitics. Half tie executives' annual variable pay to criteria linked to AI or cybersecurity, and the targets attached were met or exceeded in 95% of cases, which leads the regulator to ask for clearer justification when AI is cited. The study rests on companies' own disclosures, names none of them, and its pay figures blend AI and cybersecurity. [AMF release, 24 Nov 2026](https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lia-la-cybersecurite-et-la-geopolitique-ainsi-que-la-parite-dans-les-instances-de-gouvernance-au)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#amf-cac40-boards-ai) · [gouvernance](gouvernance.md) · [regulation](regulation.md) · [corporate](corporate.md) · [france](france.md) · [survey](survey.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w48-bis-eib-ai-productivity-europe" data-aixpm-key="/editions/2026-w48/bis-eib-ai-productivity-europe/" data-aixpm-date="2026-11-27" data-aixpm-title="AI adoption raised European firms&#x27; productivity by about 4%, and only medium and large firms gained." markdown>
+
+**AI adoption raised European firms' productivity by about 4%, and only medium and large firms gained.** A study by economists of the Bank for International Settlements and the European Investment Bank, summarised by its authors in Confindustria's 2026 industry report, covers more than 24,000 firms over 2019–2024: adopters gained about 4% in labour productivity with no significant effect on employment, 8% for large firms, 4% for medium ones and nothing statistically significant for micro and small firms. Staff training and spending on software and data amplify the effect, by about 5.9 and 2.4 points for each additional percentage point of investment. The survey question covers big data analytics and AI, so the data largely predate generative AI assistants; the paper itself was not read. [Confindustria, Rapporto Industria 2026 (PDF), 25 Nov 2026](https://public.confindustria.it/repository/2026/11/24132224/pubblicazioni-la-manifattura-oltre-la-fabbri-Rapporto-industria-2026.pdf) · [Confindustria summary page, 25 Nov 2026](https://www.confindustria.it/pubblicazioni/la-manifattura-oltre-la-fabbrica-servizi-ia-e-clima)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#bis-eib-ai-productivity-europe) · [survey](survey.md) · [roi-chiffre](roi-chiffre.md) · [analyse](analyse.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w48-emlyon-consulting-ai-barometer" data-aixpm-key="/editions/2026-w48/emlyon-consulting-ai-barometer/" data-aixpm-date="2026-11-27" data-aixpm-title="Among French consultants, 83% have a firm AI policy but only 18% have team standards for checking AI-made deliverables." markdown>
+
+**Among French consultants, 83% have a firm AI policy but only 18% have team standards for checking AI-made deliverables.** Emlyon's first Consulting & AI barometer, first published in July and relayed this week by IT Social, surveyed 109 consultants, 98% of them in France: 72% use AI every day. Asked who benefits most from the productivity gain, 62% name the consultants themselves, 25% the clients and 13% the firm; 43% expect an "obelisk-shaped" firm within five years, with fewer juniors under a core of experts. The authors state that the panel is not representative, and the answers were collected between October 2025 and January 2026. [IT Social, 23 Nov 2026](https://itsocial.fr/metiers/metiers-articles/consultants-et-ia-le-modele-en-obelisque-fragilise-la-formation-des-experts-de-demain/) · [emlyon business school release, 2 Jul 2026](https://em-lyon.com/en/press-releases/consulting-ai-barometer)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#emlyon-consulting-ai-barometer) · [consulting-model](consulting-model.md) · [juniors](juniors.md) · [gouvernance-manquante](gouvernance-manquante.md) · [survey](survey.md) · [france](france.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w48-anthropic-working-with-ai-report" data-aixpm-key="/editions/2026-w48/anthropic-working-with-ai-report/" data-aixpm-date="2026-11-27" data-aixpm-title="Anthropic&#x27;s customer interviews put human review of AI output as the top adoption bottleneck." markdown>
+
+**Anthropic's customer interviews put human review of AI output as the top adoption bottleneck.** For its "Working with AI" report, Anthropic ran 66 interviews at 58 US companies, all of them its own customers, covering nearly 300 AI applications: respondents report higher output or better quality for 55% of them and no business value so far for 19%. The obstacles cited most often are internal: too much AI output for humans to review (49 mentions), employee resistance (43) and required expert review and testing (42). People at two-thirds of the companies report reduced hiring because of AI, while layoffs are rare; the sample is not representative and the value ratings are self-reported. [Anthropic, 23 Nov 2026](https://www.anthropic.com/research/working-with-ai) · [The Decoder, 25 Nov 2026](https://the-decoder.com/anthropic-study-shows-the-hardest-part-of-adopting-ai-at-work-has-little-to-do-with-learning-the-tools/)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#anthropic-working-with-ai-report) · [friction-praticien](friction-praticien.md) · [change-management](change-management.md) · [transformation-workforce](transformation-workforce.md) · [survey](survey.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w46-france-most-cautious-market" data-aixpm-key="/editions/2026-w46/france-most-cautious-market/" data-aixpm-date="2026-11-10" data-aixpm-title="France is the most cautious market on enterprise AI, and the least prepared." markdown>
 

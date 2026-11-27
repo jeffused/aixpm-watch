@@ -9,9 +9,27 @@ description: "Regulation and regulators acting on AI"
 
 *Regulation and regulators acting on AI*
 
-3 edition items · 0 archive articles · [all themes](index.md)
+5 edition items · 0 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w48-amf-cac40-boards-ai" data-aixpm-key="/editions/2026-w48/amf-cac40-boards-ai/" data-aixpm-date="2026-11-27" data-aixpm-title="Half of CAC 40 boards say they have debated AI, and bonus targets tied to it are almost always met." markdown>
+
+**Half of CAC 40 boards say they have debated AI, and bonus targets tied to it are almost always met.** The AMF's 2026 corporate governance report draws on what the 34 French CAC 40 companies published in early 2026: half report a specific board discussion of AI, against 59% for cybersecurity and 41% for geopolitics. Half tie executives' annual variable pay to criteria linked to AI or cybersecurity, and the targets attached were met or exceeded in 95% of cases, which leads the regulator to ask for clearer justification when AI is cited. The study rests on companies' own disclosures, names none of them, and its pay figures blend AI and cybersecurity. [AMF release, 24 Nov 2026](https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lia-la-cybersecurite-et-la-geopolitique-ainsi-que-la-parite-dans-les-instances-de-gouvernance-au)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#amf-cac40-boards-ai) · [gouvernance](gouvernance.md) · [regulation](regulation.md) · [corporate](corporate.md) · [france](france.md) · [survey](survey.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w48-ai-act-fria-draft-template" data-aixpm-key="/editions/2026-w48/ai-act-fria-draft-template/" data-aixpm-date="2026-11-27" data-aixpm-title="The Commission&#x27;s draft template for the AI Act&#x27;s fundamental rights impact assessment is open for comment until 15 January 2027." markdown>
+
+**The Commission's draft template for the AI Act's fundamental rights impact assessment is open for comment until 15 January 2027.** Certain deployers of high-risk AI systems must complete the assessment before deployment and notify the result to the market surveillance authority, an obligation that applies from 2 December 2027; volunteers can apply by 4 December 2026 to test the draft with the AI Office. According to a Journal du Net column that read the draft, it concerns public bodies and private providers of public services, credit scoring, and risk pricing in life and health insurance; each risk is rated on probability and severity on three levels, with a named responsible person and a signature. The columnist sells AI Act compliance advice, and the template itself was not opened for this edition. [European Commission, 16 Nov 2026](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act) · [Journal du Net, 25 Nov 2026](https://www.journaldunet.com/intelligence-artificielle/1559091-ia-a-haut-risque-le-formulaire-que-banques-assureurs-et-services-publics-devront-signer-est-sur-la-table/)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#ai-act-fria-draft-template) · [regulation](regulation.md) · [risque](risque.md) · [controle-pmo](controle-pmo.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-10-fca-ai-governance-review" data-aixpm-key="/editions/2026-10/fca-ai-governance-review/" data-aixpm-date="2026-10-31" data-aixpm-title="The UK financial regulator finds firms deploying AI before deciding how to govern it." markdown>
 

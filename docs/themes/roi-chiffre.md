@@ -9,9 +9,18 @@ description: "Concrete figure cited"
 
 *Concrete figure cited*
 
-10 edition items · 22 archive articles · [all themes](index.md)
+11 edition items · 22 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w48-bis-eib-ai-productivity-europe" data-aixpm-key="/editions/2026-w48/bis-eib-ai-productivity-europe/" data-aixpm-date="2026-11-27" data-aixpm-title="AI adoption raised European firms&#x27; productivity by about 4%, and only medium and large firms gained." markdown>
+
+**AI adoption raised European firms' productivity by about 4%, and only medium and large firms gained.** A study by economists of the Bank for International Settlements and the European Investment Bank, summarised by its authors in Confindustria's 2026 industry report, covers more than 24,000 firms over 2019–2024: adopters gained about 4% in labour productivity with no significant effect on employment, 8% for large firms, 4% for medium ones and nothing statistically significant for micro and small firms. Staff training and spending on software and data amplify the effect, by about 5.9 and 2.4 points for each additional percentage point of investment. The survey question covers big data analytics and AI, so the data largely predate generative AI assistants; the paper itself was not read. [Confindustria, Rapporto Industria 2026 (PDF), 25 Nov 2026](https://public.confindustria.it/repository/2026/11/24132224/pubblicazioni-la-manifattura-oltre-la-fabbri-Rapporto-industria-2026.pdf) · [Confindustria summary page, 25 Nov 2026](https://www.confindustria.it/pubblicazioni/la-manifattura-oltre-la-fabbrica-servizi-ia-e-clima)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#bis-eib-ai-productivity-europe) · [survey](survey.md) · [roi-chiffre](roi-chiffre.md) · [analyse](analyse.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w46-nice-qantas-cut-jobs" data-aixpm-key="/editions/2026-w46/nice-qantas-cut-jobs/" data-aixpm-date="2026-11-10" data-aixpm-title="NICE and Qantas cut jobs months after saying they would not." markdown>
 

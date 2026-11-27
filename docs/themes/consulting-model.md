@@ -9,9 +9,27 @@ description: "Consulting business model: pricing, fees, staffing ratios, clients
 
 *Consulting business model: pricing, fees, staffing ratios, clients doing the work themselves*
 
-11 edition items · 0 archive articles · [all themes](index.md)
+13 edition items · 0 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w48-emlyon-consulting-ai-barometer" data-aixpm-key="/editions/2026-w48/emlyon-consulting-ai-barometer/" data-aixpm-date="2026-11-27" data-aixpm-title="Among French consultants, 83% have a firm AI policy but only 18% have team standards for checking AI-made deliverables." markdown>
+
+**Among French consultants, 83% have a firm AI policy but only 18% have team standards for checking AI-made deliverables.** Emlyon's first Consulting & AI barometer, first published in July and relayed this week by IT Social, surveyed 109 consultants, 98% of them in France: 72% use AI every day. Asked who benefits most from the productivity gain, 62% name the consultants themselves, 25% the clients and 13% the firm; 43% expect an "obelisk-shaped" firm within five years, with fewer juniors under a core of experts. The authors state that the panel is not representative, and the answers were collected between October 2025 and January 2026. [IT Social, 23 Nov 2026](https://itsocial.fr/metiers/metiers-articles/consultants-et-ia-le-modele-en-obelisque-fragilise-la-formation-des-experts-de-demain/) · [emlyon business school release, 2 Jul 2026](https://em-lyon.com/en/press-releases/consulting-ai-barometer)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#emlyon-consulting-ai-barometer) · [consulting-model](consulting-model.md) · [juniors](juniors.md) · [gouvernance-manquante](gouvernance-manquante.md) · [survey](survey.md) · [france](france.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w48-oliver-wyman-buys-synpulse" data-aixpm-key="/editions/2026-w48/oliver-wyman-buys-synpulse/" data-aixpm-date="2026-11-27" data-aixpm-title="Oliver Wyman is buying Synpulse to add technology and AI engineering to its strategy work." markdown>
+
+**Oliver Wyman is buying Synpulse to add technology and AI engineering to its strategy work.** Marsh's management-consulting business agreed to acquire Synpulse, a technology consulting firm serving banks, insurers and wealth managers with about 1,200 employees; terms are undisclosed and closing is expected in early 2027. CEO Ted Moynihan: "Our clients don't separate strategy from technology and execution - they need great ideas to deliver real change." The announcement is the companies' own, relayed by a trade outlet. [Insurance Business, 20 Nov 2026](https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/marshs-oliver-wyman-to-buy-synpulse-in-ai-consulting-push-598251.aspx)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#oliver-wyman-buys-synpulse) · [consulting-model](consulting-model.md) · [corporate](corporate.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-10-ai-artifacts-vs-powerpoint" data-aixpm-key="/editions/2026-10/ai-artifacts-vs-powerpoint/" data-aixpm-date="2026-10-31" data-aixpm-title="Consultants split over AI-generated artifacts replacing PowerPoint." markdown>
 

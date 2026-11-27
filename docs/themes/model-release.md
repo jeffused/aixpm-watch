@@ -9,9 +9,18 @@ description: "New model or model family released"
 
 *New model or model family released*
 
-11 edition items · 0 archive articles · [all themes](index.md)
+12 edition items · 0 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w48-openai-gpt-6-2-rollout" data-aixpm-key="/editions/2026-w48/openai-gpt-6-2-rollout/" data-aixpm-date="2026-11-27" data-aixpm-title="OpenAI rolled GPT-6.2 into ChatGPT, tightened its quotas and began testing inference it cannot read." markdown>
+
+**OpenAI rolled GPT-6.2 into ChatGPT, tightened its quotas and began testing inference it cannot read.** A chat-tuned GPT-6.2 Sol, from the model family released on 17 November, is now available worldwide to Plus, Pro, Business and Enterprise users; the reported gains come from OpenAI's internal tests. After OpenAI fixed a billing bug that had applied wrong discounts, users reach their limits 40% faster on GPT-6.2 Astra and 25% faster on Sol than the week before, according to an OpenAI engineer. Separately, the company is piloting "Private Inference" with its first enterprise customers: queries run on isolated hardware so that OpenAI cannot access the data, a claim that is the vendor's own. [The Decoder, 23 Nov 2026](https://the-decoder.com/openai-updates-chatgpt-to-handle-complex-everyday-questions-web-searches-and-images-more-reliably/) · [The Decoder, 26 Nov 2026](https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/) · [The Decoder, 25 Nov 2026](https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data/)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#openai-gpt-6-2-rollout) · [model-release](model-release.md) · [tool-chatgpt](tool-chatgpt.md) · [enabler-confidentialite](enabler-confidentialite.md) · [cout-cache](cout-cache.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w46-claude-fable-5-2-release" data-aixpm-key="/editions/2026-w46/claude-fable-5-2-release/" data-aixpm-date="2026-11-10" data-aixpm-title="Anthropic released Claude Fable 5.2 and Mythos 5.2." markdown>
 

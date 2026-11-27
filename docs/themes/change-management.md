@@ -9,9 +9,27 @@ description: "Change management"
 
 *Change management*
 
-1 edition item · 33 archive articles · [all themes](index.md)
+3 edition items · 33 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w48-la-poste-ai-union-agreement" data-aixpm-key="/editions/2026-w48/la-poste-ai-union-agreement/" data-aixpm-date="2026-11-27" data-aixpm-title="La Poste writes its AI rules into an agreement with four unions." markdown>
+
+**La Poste writes its AI rules into an agreement with four unions.** Signed on 19 November with the CFDT, CGT, FO and CFE-CGC and in force from 1 December 2026 for 28 months, the agreement bars an AI tool from being the sole basis of a decision on a postal worker's appraisal, promotion, pay, assignment or discipline, puts training before any tool that deeply changes a job, and creates a joint AI and social dialogue committee that reviews significant projects. The clauses are as reported by Clubic and by the CGT, which notes that the text guarantees neither jobs nor a share of productivity gains; the signatories acknowledge that time savings cannot yet be measured reliably. [La Poste Groupe release, 23 Nov 2026](https://www.lapostegroupe.com/fr/actualite/la-poste-signe-un-accord-cadre-dedie-a-lia-pour-accompagner-sa-transformation-et-placer-lhumain-au-coeur-des-usages) · [Clubic, 23 Nov 2026](https://www.clubic.com/actualite-640651-la-poste-signe-son-premier-accord-sur-l-ia-et-l-algorithme-ne-pourra-pas-decider-a-la-place-des-postiers.html) · [CGT FAPT, 23 Nov 2026](https://cgt-fapt.fr/posts/37paw9fn4oTfwQPNrGmTsT/accord-ia-a-la-poste-ce-que-la-cgt-a-obtenu)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#la-poste-ai-union-agreement) · [gouvernance](gouvernance.md) · [change-management](change-management.md) · [corporate](corporate.md) · [france](france.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w48-anthropic-working-with-ai-report" data-aixpm-key="/editions/2026-w48/anthropic-working-with-ai-report/" data-aixpm-date="2026-11-27" data-aixpm-title="Anthropic&#x27;s customer interviews put human review of AI output as the top adoption bottleneck." markdown>
+
+**Anthropic's customer interviews put human review of AI output as the top adoption bottleneck.** For its "Working with AI" report, Anthropic ran 66 interviews at 58 US companies, all of them its own customers, covering nearly 300 AI applications: respondents report higher output or better quality for 55% of them and no business value so far for 19%. The obstacles cited most often are internal: too much AI output for humans to review (49 mentions), employee resistance (43) and required expert review and testing (42). People at two-thirds of the companies report reduced hiring because of AI, while layoffs are rare; the sample is not representative and the value ratings are self-reported. [Anthropic, 23 Nov 2026](https://www.anthropic.com/research/working-with-ai) · [The Decoder, 25 Nov 2026](https://the-decoder.com/anthropic-study-shows-the-hardest-part-of-adopting-ai-at-work-has-little-to-do-with-learning-the-tools/)
+
+[Week 48 (20–27 Nov 2026)](../editions/2026-w48.md#anthropic-working-with-ai-report) · [friction-praticien](friction-praticien.md) · [change-management](change-management.md) · [transformation-workforce](transformation-workforce.md) · [survey](survey.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-07-atlassian-ai-change-management" data-aixpm-key="/editions/2026-07/atlassian-ai-change-management/" data-aixpm-date="2026-07-31" data-aixpm-title="Atlassian says its own AI rollout stalled until it was run as change management." markdown>
 
