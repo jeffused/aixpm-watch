@@ -9,9 +9,27 @@ description: "Reports and documents"
 
 *Reports and documents*
 
-2 edition items · 5 archive articles · [all themes](index.md)
+4 edition items · 5 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w49-mit-soa-actuarial-ai-signoff" data-aixpm-key="/editions/2026-w49/mit-soa-actuarial-ai-signoff/" data-aixpm-date="2026-12-04" data-aixpm-title="Senior actuaries say AI output strains the rule that a named professional signs off replicable results." markdown>
+
+**Senior actuaries say AI output strains the rule that a named professional signs off replicable results.** A qualitative study by the MIT AI Risk Initiative, funded by the Society of Actuaries Research Institute, interviewed 13 senior leaders at carriers, reinsurers, Big Four firms and professional bodies: non-deterministic, frequently updated models clash with standards that require replicable, explainable results under a named actuary's sign-off. ERGO NEXT's chief actuary Philip Natoli says faster analysis creates "a new bottleneck", because "the actuary still has to stand in front of all of them and be accountable for every one"; leaders also worry that AI is absorbing the entry-level tasks through which juniors built judgment. The sample is small and skewed toward advanced users; the report was read through Insurance Business. [Insurance Business, 2 Dec 2026](https://www.insurancebusinessmag.com/us/news/technology/actuarial-ai-governance-is-lagging-as-adoption-accelerates-mitsoa-study-599627.aspx)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#mit-soa-actuarial-ai-signoff) · [gouvernance-manquante](gouvernance-manquante.md) · [juniors](juniors.md) · [risque](risque.md) · [deliverable-reports](deliverable-reports.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w49-aws-quick-agent-office-docs" data-aixpm-key="/editions/2026-w49/aws-quick-agent-office-docs/" data-aixpm-date="2026-12-04" data-aixpm-title="Amazon is releasing documents, spreadsheets and slides in which agents edit alongside employees." markdown>
+
+**Amazon is releasing documents, spreadsheets and slides in which agents edit alongside employees.** Quick Docs enters preview in December and Quick Sheets and Quick Slides in January 2027; agents work inside the file with their own cursor, keep data up to date, answer comments and make tracked edits. According to The Decoder, the apps are included in AWS Quick's existing $20 and $40 per-user monthly plans and import and export Word, Excel and PowerPoint files; AWS says the technology behind Quick Docs is used by more than 150,000 Amazon employees each month. [Amazon, 30 Nov 2026](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work) · [The Decoder, 30 Nov 2026](https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#aws-quick-agent-office-docs) · [outil-emergent](outil-emergent.md) · [agents](agents.md) · [deliverable-reports](deliverable-reports.md) · [deliverable-slides](deliverable-slides.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w46-ai-generated-project-documents" data-aixpm-key="/editions/2026-w46/ai-generated-project-documents/" data-aixpm-date="2026-11-10" data-aixpm-title="AI-generated project documents shift the review work onto the team." markdown>
 

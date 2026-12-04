@@ -9,9 +9,18 @@ description: "Strategic framing or analysis piece"
 
 *Strategic framing or analysis piece*
 
-3 edition items · 11 archive articles · [all themes](index.md)
+4 edition items · 11 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w49-anthropic-delays-next-model-training" data-aixpm-key="/editions/2026-w49/anthropic-delays-next-model-training/" data-aixpm-date="2026-12-04" data-aixpm-title="Anthropic has delayed training its next frontier model by at least six weeks to raise its safety standards." markdown>
+
+**Anthropic has delayed training its next frontier model by at least six weeks to raise its safety standards.** In an essay published on 30 November, CEO Dario Amodei writes that pretraining of the next model moved from November to January to improve the security of the model weights and the quality of its alignment, that no incident prompted the delay, and that it will be extended if progress is insufficient by January. Anthropic is moving more than 100 additional technical staff from capability teams to alignment, security, monitoring and safeguards, and has paused the general release of new frontier models until its misuse classifiers improve. The essay also proposes five principles for frontier AI legislation, including mandatory third-party testing. [Dario Amodei, "We Must Pace the Frontier, Part 2", 30 Nov 2026](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) · [The Decoder, 30 Nov 2026](https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#anthropic-delays-next-model-training) · [tool-claude](tool-claude.md) · [regulation](regulation.md) · [analyse](analyse.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w48-bis-eib-ai-productivity-europe" data-aixpm-key="/editions/2026-w48/bis-eib-ai-productivity-europe/" data-aixpm-date="2026-11-27" data-aixpm-title="AI adoption raised European firms&#x27; productivity by about 4%, and only medium and large firms gained." markdown>
 

@@ -9,9 +9,18 @@ description: "Feeding AI real project or client context: knowledge bases, wikis,
 
 *Feeding AI real project or client context: knowledge bases, wikis, skills libraries, connectors*
 
-4 edition items · 0 archive articles · [all themes](index.md)
+5 edition items · 0 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w49-aws-greenlight-agent-rules" data-aixpm-key="/editions/2026-w49/aws-greenlight-agent-rules/" data-aixpm-date="2026-12-04" data-aixpm-title="AWS launched tools that give agents shared business context, enforced rules and spending limits." markdown>
+
+**AWS launched tools that give agents shared business context, enforced rules and spending limits.** At re:Invent, AWS made AWS Context generally available: a graph of a company's data, business terms and rules that teams can review before agents use it, on which 3M says accuracy on its most common questions doubled during the preview. AWS Greenlight, in preview, turns rules written in plain English, such as "refunds over $200 require approval", into checks enforced outside the model, and Amazon Bedrock Gateway, in gated preview, lets administrators set dollar limits on model use by user, group or role. The capability claims are AWS's own, and only AWS Context is generally available. [Amazon, re:Invent 2026 news briefing, 3 Dec 2026](https://aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates) · [The Neuron, 1 Dec 2026](https://theneuron.ai/news/aws-wants-ai-agents-to-have-rules-they-cant-talk-their-way-around/)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#aws-greenlight-agent-rules) · [agents](agents.md) · [gouvernance](gouvernance.md) · [cout-cache](cout-cache.md) · [outil-emergent](outil-emergent.md) · [knowledge-base](knowledge-base.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-10-ai-artifacts-vs-powerpoint" data-aixpm-key="/editions/2026-10/ai-artifacts-vs-powerpoint/" data-aixpm-date="2026-10-31" data-aixpm-title="Consultants split over AI-generated artifacts replacing PowerPoint." markdown>
 

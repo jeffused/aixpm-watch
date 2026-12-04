@@ -9,9 +9,45 @@ description: "AI governance in place: policy, controls, accountability"
 
 *AI governance in place: policy, controls, accountability*
 
-7 edition items · 12 archive articles · [all themes](index.md)
+11 edition items · 12 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w49-credit-agricole-secur-ia-agents" data-aixpm-key="/editions/2026-w49/credit-agricole-secur-ia-agents/" data-aixpm-date="2026-12-04" data-aixpm-title="Crédit Agricole lets its business teams build and share their own AI agents on an internal platform." markdown>
+
+**Crédit Agricole lets its business teams build and share their own AI agents on an internal platform.** Within a budget of nearly €500 million for AI over 2026–2028, the group's dedicated AI company is rolling out Sécur'IA, built with the French firm Prisme.ai, on which business teams design, use and share agents connected to the information system, with Mistral as model partner. The previous assistant is used regularly by nearly nine in ten trained employees, and the chief data and AI officer, Aldrick Zappellini, cites an agent that checks whether a project or a piece of code is compliant and lists what to improve. La Tribune presents the choice of European vendors and internally deployed tools as a way to avoid shadow AI; the figures are the bank's own and the interview was read only up to its paywall. [La Tribune, 26 Nov 2026](https://www.latribune.fr/article/tech/125018808878414/ia-pour-tous-le-credit-agricole-lance-son-grand-chantier-en-interne-et-bientot-pour-les-clients) · [Boursier.com (Bourse Direct), relaying the group's release, 20 Oct 2026](https://www.boursedirect.fr/fr/actualites/categorie/accords/credit-agricole-accelere-dans-l-ia-boursier-c7094db109110fa20bd99c39d9f69cdcfc45dfc1)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#credit-agricole-secur-ia-agents) · [agents](agents.md) · [shadow-ai](shadow-ai.md) · [gouvernance](gouvernance.md) · [corporate](corporate.md) · [france](france.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w49-esma-ai-supervisory-action" data-aixpm-key="/editions/2026-w49/esma-ai-supervisory-action/" data-aixpm-date="2026-12-04" data-aixpm-title="EU securities supervisors will review how investment firms govern their AI in 2027." markdown>
+
+**EU securities supervisors will review how investment firms govern their AI in 2027.** ESMA and the national authorities will run a Common Supervisory Action during 2027 on how firms use AI in investment services and comply with MiFID II. It covers client chatbots and tools that support investment decisions; who is responsible for AI tools and their outputs, how new uses are approved and monitored, whether staff are trained, and how firms oversee third-party or publicly available AI tools; and how they prevent inaccurate or misleading outputs and bias while keeping human oversight. The announcement sets the scope only, with no countries, firm numbers or findings yet. [ESMA release, 1 Dec 2026](https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#esma-ai-supervisory-action) · [regulation](regulation.md) · [gouvernance](gouvernance.md) · [enabler-ai-policy](enabler-ai-policy.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w49-mercedes-hancock-agent-governance" data-aixpm-key="/editions/2026-w49/mercedes-hancock-agent-governance/" data-aixpm-date="2026-12-04" data-aixpm-title="Mercedes-Benz USA applies the same four checks to every agent instead of debating each use case." markdown>
+
+**Mercedes-Benz USA applies the same four checks to every agent instead of debating each use case.** At a Bloomberg summit reported by CIO.com, Mercedes-Benz North America's CIO Daniela Dimitrova said every agent, internal or external, needs a named business owner, explainability, data protection and safety testing before and after deployment: "It's a way we can speed up implementation because we don't have to discuss every use case." John Hancock's CIO Kartik Sakthivel said every agent must start from a defined business problem and that the insurer rebuilt ROI around consumption, asking whether an agent costing $200,000 should do a job a $50,000-a-year intern could handle. These are conference remarks at a vendor-partnered event, and the only result given, thousands of hours a year cut to minutes in dealer support, is Mercedes's own. [CIO.com, 26 Nov 2026](https://www.cio.com/article/4253028/what-cios-use-to-build-an-agentic-enterprise.html)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#mercedes-hancock-agent-governance) · [agents](agents.md) · [gate-review](gate-review.md) · [gouvernance](gouvernance.md) · [cout-cache](cout-cache.md) · [corporate](corporate.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w49-aws-greenlight-agent-rules" data-aixpm-key="/editions/2026-w49/aws-greenlight-agent-rules/" data-aixpm-date="2026-12-04" data-aixpm-title="AWS launched tools that give agents shared business context, enforced rules and spending limits." markdown>
+
+**AWS launched tools that give agents shared business context, enforced rules and spending limits.** At re:Invent, AWS made AWS Context generally available: a graph of a company's data, business terms and rules that teams can review before agents use it, on which 3M says accuracy on its most common questions doubled during the preview. AWS Greenlight, in preview, turns rules written in plain English, such as "refunds over $200 require approval", into checks enforced outside the model, and Amazon Bedrock Gateway, in gated preview, lets administrators set dollar limits on model use by user, group or role. The capability claims are AWS's own, and only AWS Context is generally available. [Amazon, re:Invent 2026 news briefing, 3 Dec 2026](https://aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates) · [The Neuron, 1 Dec 2026](https://theneuron.ai/news/aws-wants-ai-agents-to-have-rules-they-cant-talk-their-way-around/)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#aws-greenlight-agent-rules) · [agents](agents.md) · [gouvernance](gouvernance.md) · [cout-cache](cout-cache.md) · [outil-emergent](outil-emergent.md) · [knowledge-base](knowledge-base.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w48-la-poste-ai-union-agreement" data-aixpm-key="/editions/2026-w48/la-poste-ai-union-agreement/" data-aixpm-date="2026-11-27" data-aixpm-title="La Poste writes its AI rules into an agreement with four unions." markdown>
 

@@ -9,9 +9,18 @@ description: "Gate reviews, stop/go rules"
 
 *Gate reviews, stop/go rules*
 
-1 edition item · 4 archive articles · [all themes](index.md)
+2 edition items · 4 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w49-mercedes-hancock-agent-governance" data-aixpm-key="/editions/2026-w49/mercedes-hancock-agent-governance/" data-aixpm-date="2026-12-04" data-aixpm-title="Mercedes-Benz USA applies the same four checks to every agent instead of debating each use case." markdown>
+
+**Mercedes-Benz USA applies the same four checks to every agent instead of debating each use case.** At a Bloomberg summit reported by CIO.com, Mercedes-Benz North America's CIO Daniela Dimitrova said every agent, internal or external, needs a named business owner, explainability, data protection and safety testing before and after deployment: "It's a way we can speed up implementation because we don't have to discuss every use case." John Hancock's CIO Kartik Sakthivel said every agent must start from a defined business problem and that the insurer rebuilt ROI around consumption, asking whether an agent costing $200,000 should do a job a $50,000-a-year intern could handle. These are conference remarks at a vendor-partnered event, and the only result given, thousands of hours a year cut to minutes in dealer support, is Mercedes's own. [CIO.com, 26 Nov 2026](https://www.cio.com/article/4253028/what-cios-use-to-build-an-agentic-enterprise.html)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#mercedes-hancock-agent-governance) · [agents](agents.md) · [gate-review](gate-review.md) · [gouvernance](gouvernance.md) · [cout-cache](cout-cache.md) · [corporate](corporate.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-10-gartner-13-percent-cios-value" data-aixpm-key="/editions/2026-10/gartner-13-percent-cios-value/" data-aixpm-date="2026-10-31" data-aixpm-title="Only 13% of CIOs report significant AI value, and stop rules separate the leaders." markdown>
 

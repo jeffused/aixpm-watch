@@ -9,9 +9,27 @@ description: "Regulation and regulators acting on AI"
 
 *Regulation and regulators acting on AI*
 
-5 edition items · 0 archive articles · [all themes](index.md)
+7 edition items · 0 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w49-esma-ai-supervisory-action" data-aixpm-key="/editions/2026-w49/esma-ai-supervisory-action/" data-aixpm-date="2026-12-04" data-aixpm-title="EU securities supervisors will review how investment firms govern their AI in 2027." markdown>
+
+**EU securities supervisors will review how investment firms govern their AI in 2027.** ESMA and the national authorities will run a Common Supervisory Action during 2027 on how firms use AI in investment services and comply with MiFID II. It covers client chatbots and tools that support investment decisions; who is responsible for AI tools and their outputs, how new uses are approved and monitored, whether staff are trained, and how firms oversee third-party or publicly available AI tools; and how they prevent inaccurate or misleading outputs and bias while keeping human oversight. The announcement sets the scope only, with no countries, firm numbers or findings yet. [ESMA release, 1 Dec 2026](https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#esma-ai-supervisory-action) · [regulation](regulation.md) · [gouvernance](gouvernance.md) · [enabler-ai-policy](enabler-ai-policy.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w49-anthropic-delays-next-model-training" data-aixpm-key="/editions/2026-w49/anthropic-delays-next-model-training/" data-aixpm-date="2026-12-04" data-aixpm-title="Anthropic has delayed training its next frontier model by at least six weeks to raise its safety standards." markdown>
+
+**Anthropic has delayed training its next frontier model by at least six weeks to raise its safety standards.** In an essay published on 30 November, CEO Dario Amodei writes that pretraining of the next model moved from November to January to improve the security of the model weights and the quality of its alignment, that no incident prompted the delay, and that it will be extended if progress is insufficient by January. Anthropic is moving more than 100 additional technical staff from capability teams to alignment, security, monitoring and safeguards, and has paused the general release of new frontier models until its misuse classifiers improve. The essay also proposes five principles for frontier AI legislation, including mandatory third-party testing. [Dario Amodei, "We Must Pace the Frontier, Part 2", 30 Nov 2026](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) · [The Decoder, 30 Nov 2026](https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#anthropic-delays-next-model-training) · [tool-claude](tool-claude.md) · [regulation](regulation.md) · [analyse](analyse.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w48-amf-cac40-boards-ai" data-aixpm-key="/editions/2026-w48/amf-cac40-boards-ai/" data-aixpm-date="2026-11-27" data-aixpm-title="Half of CAC 40 boards say they have debated AI, and bonus targets tied to it are almost always met." markdown>
 

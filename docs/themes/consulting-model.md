@@ -9,9 +9,18 @@ description: "Consulting business model: pricing, fees, staffing ratios, clients
 
 *Consulting business model: pricing, fees, staffing ratios, clients doing the work themselves*
 
-13 edition items · 0 archive articles · [all themes](index.md)
+14 edition items · 0 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w49-slalom-outcome-based-ai-work" data-aixpm-key="/editions/2026-w49/slalom-outcome-based-ai-work/" data-aixpm-date="2026-12-04" data-aixpm-title="Slalom says clients no longer pay for AI pilots and are moving to fixed-price and outcome-based work." markdown>
+
+**Slalom says clients no longer pay for AI pilots and are moving to fixed-price and outcome-based work.** Claire McFarlane, Slalom's director of alliances and partnerships for Australia and New Zealand, told ARN that last year's tolerance for pilots and proofs of concept is gone: "Now there is an absolute mandate on, 'You need to get this into production, and you need to get ROI from it.'" Builds that took a few months may now take a week or less, which moves engagements away from time and materials ("Outcome-based and fixed-price models are becoming increasingly popular"), and she sees new work in AI governance, consumption management and cost control. It is one firm's regional account, given at AWS re:Invent (the journalist was AWS's guest), with no figures. [ARN, 3 Dec 2026](https://www.arnnet.com.au/article/4255436/how-ai-is-changing-the-economics-of-consulting-for-slalom.html)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#slalom-outcome-based-ai-work) · [consulting-model](consulting-model.md) · [cout-cache](cout-cache.md) · [corporate](corporate.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w48-emlyon-consulting-ai-barometer" data-aixpm-key="/editions/2026-w48/emlyon-consulting-ai-barometer/" data-aixpm-date="2026-11-27" data-aixpm-title="Among French consultants, 83% have a firm AI policy but only 18% have team standards for checking AI-made deliverables." markdown>
 

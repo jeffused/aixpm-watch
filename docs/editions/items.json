@@ -1,6 +1,228 @@
 {
 "items": [
 {
+"edition": "2026-w49",
+"label": "Week 49 (28 Nov–4 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-04",
+"id": "s1",
+"key": "/editions/2026-w49/s1/",
+"section": "summary",
+"title": "Control over AI is being formalised: ESMA will review how investment firms govern their AI in 2027, and Crédit Agricole routes staff-built agents through one internal platform.",
+"text": "",
+"tags": [],
+"sources": []
+},
+{
+"edition": "2026-w49",
+"label": "Week 49 (28 Nov–4 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-04",
+"id": "s2",
+"key": "/editions/2026-w49/s2/",
+"section": "summary",
+"title": "Checking AI output is the recurring cost: it is the first reason euro-area workers see no gain, and senior actuaries say it strains the rule that a named professional signs off the results.",
+"text": "",
+"tags": [],
+"sources": []
+},
+{
+"edition": "2026-w49",
+"label": "Week 49 (28 Nov–4 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-04",
+"id": "s3",
+"key": "/editions/2026-w49/s3/",
+"section": "summary",
+"title": "Consulting clients now want production and ROI rather than pilots, while AWS ships shared context, enforced rules and spending limits for agents.",
+"text": "",
+"tags": [],
+"sources": []
+},
+{
+"edition": "2026-w49",
+"label": "Week 49 (28 Nov–4 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-04",
+"id": "credit-agricole-secur-ia-agents",
+"key": "/editions/2026-w49/credit-agricole-secur-ia-agents/",
+"section": "enterprise",
+"title": "Crédit Agricole lets its business teams build and share their own AI agents on an internal platform.",
+"text": "Within a budget of nearly €500 million for AI over 2026–2028, the group's dedicated AI company is rolling out Sécur'IA, built with the French firm Prisme.ai, on which business teams design, use and share agents connected to the information system, with Mistral as model partner. The previous assistant is used regularly by nearly nine in ten trained employees, and the chief data and AI officer, Aldrick Zappellini, cites an agent that checks whether a project or a piece of code is compliant and lists what to improve. La Tribune presents the choice of European vendors and internally deployed tools as a way to avoid shadow AI; the figures are the bank's own and the interview was read only up to its paywall.",
+"tags": [
+"agents",
+"shadow-ai",
+"gouvernance",
+"corporate",
+"france"
+],
+"sources": [
+"La Tribune",
+"Boursier.com (Bourse Direct), relaying the group's release"
+]
+},
+{
+"edition": "2026-w49",
+"label": "Week 49 (28 Nov–4 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-04",
+"id": "esma-ai-supervisory-action",
+"key": "/editions/2026-w49/esma-ai-supervisory-action/",
+"section": "enterprise",
+"title": "EU securities supervisors will review how investment firms govern their AI in 2027.",
+"text": "ESMA and the national authorities will run a Common Supervisory Action during 2027 on how firms use AI in investment services and comply with MiFID II. It covers client chatbots and tools that support investment decisions; who is responsible for AI tools and their outputs, how new uses are approved and monitored, whether staff are trained, and how firms oversee third-party or publicly available AI tools; and how they prevent inaccurate or misleading outputs and bias while keeping human oversight. The announcement sets the scope only, with no countries, firm numbers or findings yet.",
+"tags": [
+"regulation",
+"gouvernance",
+"enabler-ai-policy"
+],
+"sources": [
+"ESMA release"
+]
+},
+{
+"edition": "2026-w49",
+"label": "Week 49 (28 Nov–4 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-04",
+"id": "ecb-workplace-ai-survey",
+"key": "/editions/2026-w49/ecb-workplace-ai-survey/",
+"section": "enterprise",
+"title": "In the euro area, 44% of workers use AI weekly, and checking its output is the main reason others see no gain.",
+"text": "The ECB's Consumer Expectations Survey puts weekly AI use at work at 44% of employed consumers in August 2026, with about 18% using it daily. Among users, 56% say AI increases the amount of work they complete and 47% its quality; among those reporting no increase, the most cited reason is the time needed to check or correct AI-generated results. Skills gaps and privacy and security concerns are the main barriers for non-users (data from June 2025), and the ECB calls for clear employer policies on safe use and access to approved tools; the gains are self-reported perceptions, not measured productivity.",
+"tags": [
+"survey",
+"friction-praticien",
+"enabler-ai-policy"
+],
+"sources": [
+"ECB Blog"
+]
+},
+{
+"edition": "2026-w49",
+"label": "Week 49 (28 Nov–4 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-04",
+"id": "slalom-outcome-based-ai-work",
+"key": "/editions/2026-w49/slalom-outcome-based-ai-work/",
+"section": "consulting",
+"title": "Slalom says clients no longer pay for AI pilots and are moving to fixed-price and outcome-based work.",
+"text": "Claire McFarlane, Slalom's director of alliances and partnerships for Australia and New Zealand, told ARN that last year's tolerance for pilots and proofs of concept is gone: \"Now there is an absolute mandate on, 'You need to get this into production, and you need to get ROI from it.'\" Builds that took a few months may now take a week or less, which moves engagements away from time and materials (\"Outcome-based and fixed-price models are becoming increasingly popular\"), and she sees new work in AI governance, consumption management and cost control. It is one firm's regional account, given at AWS re:Invent (the journalist was AWS's guest), with no figures.",
+"tags": [
+"consulting-model",
+"cout-cache",
+"corporate"
+],
+"sources": [
+"ARN"
+]
+},
+{
+"edition": "2026-w49",
+"label": "Week 49 (28 Nov–4 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-04",
+"id": "mit-soa-actuarial-ai-signoff",
+"key": "/editions/2026-w49/mit-soa-actuarial-ai-signoff/",
+"section": "consulting",
+"title": "Senior actuaries say AI output strains the rule that a named professional signs off replicable results.",
+"text": "A qualitative study by the MIT AI Risk Initiative, funded by the Society of Actuaries Research Institute, interviewed 13 senior leaders at carriers, reinsurers, Big Four firms and professional bodies: non-deterministic, frequently updated models clash with standards that require replicable, explainable results under a named actuary's sign-off. ERGO NEXT's chief actuary Philip Natoli says faster analysis creates \"a new bottleneck\", because \"the actuary still has to stand in front of all of them and be accountable for every one\"; leaders also worry that AI is absorbing the entry-level tasks through which juniors built judgment. The sample is small and skewed toward advanced users; the report was read through Insurance Business.",
+"tags": [
+"gouvernance-manquante",
+"juniors",
+"risque",
+"deliverable-reports"
+],
+"sources": [
+"Insurance Business"
+]
+},
+{
+"edition": "2026-w49",
+"label": "Week 49 (28 Nov–4 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-04",
+"id": "mercedes-hancock-agent-governance",
+"key": "/editions/2026-w49/mercedes-hancock-agent-governance/",
+"section": "pm",
+"title": "Mercedes-Benz USA applies the same four checks to every agent instead of debating each use case.",
+"text": "At a Bloomberg summit reported by CIO.com, Mercedes-Benz North America's CIO Daniela Dimitrova said every agent, internal or external, needs a named business owner, explainability, data protection and safety testing before and after deployment: \"It's a way we can speed up implementation because we don't have to discuss every use case.\" John Hancock's CIO Kartik Sakthivel said every agent must start from a defined business problem and that the insurer rebuilt ROI around consumption, asking whether an agent costing $200,000 should do a job a $50,000-a-year intern could handle. These are conference remarks at a vendor-partnered event, and the only result given, thousands of hours a year cut to minutes in dealer support, is Mercedes's own.",
+"tags": [
+"agents",
+"gate-review",
+"gouvernance",
+"cout-cache",
+"corporate"
+],
+"sources": [
+"CIO.com"
+]
+},
+{
+"edition": "2026-w49",
+"label": "Week 49 (28 Nov–4 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-04",
+"id": "aws-greenlight-agent-rules",
+"key": "/editions/2026-w49/aws-greenlight-agent-rules/",
+"section": "novelties",
+"title": "AWS launched tools that give agents shared business context, enforced rules and spending limits.",
+"text": "At re:Invent, AWS made AWS Context generally available: a graph of a company's data, business terms and rules that teams can review before agents use it, on which 3M says accuracy on its most common questions doubled during the preview. AWS Greenlight, in preview, turns rules written in plain English, such as \"refunds over $200 require approval\", into checks enforced outside the model, and Amazon Bedrock Gateway, in gated preview, lets administrators set dollar limits on model use by user, group or role. The capability claims are AWS's own, and only AWS Context is generally available.",
+"tags": [
+"agents",
+"gouvernance",
+"cout-cache",
+"outil-emergent",
+"knowledge-base"
+],
+"sources": [
+"Amazon, re:Invent 2026 news briefing",
+"The Neuron"
+]
+},
+{
+"edition": "2026-w49",
+"label": "Week 49 (28 Nov–4 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-04",
+"id": "aws-quick-agent-office-docs",
+"key": "/editions/2026-w49/aws-quick-agent-office-docs/",
+"section": "novelties",
+"title": "Amazon is releasing documents, spreadsheets and slides in which agents edit alongside employees.",
+"text": "Quick Docs enters preview in December and Quick Sheets and Quick Slides in January 2027; agents work inside the file with their own cursor, keep data up to date, answer comments and make tracked edits. According to The Decoder, the apps are included in AWS Quick's existing $20 and $40 per-user monthly plans and import and export Word, Excel and PowerPoint files; AWS says the technology behind Quick Docs is used by more than 150,000 Amazon employees each month.",
+"tags": [
+"outil-emergent",
+"agents",
+"deliverable-reports",
+"deliverable-slides"
+],
+"sources": [
+"Amazon",
+"The Decoder"
+]
+},
+{
+"edition": "2026-w49",
+"label": "Week 49 (28 Nov–4 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-04",
+"id": "anthropic-delays-next-model-training",
+"key": "/editions/2026-w49/anthropic-delays-next-model-training/",
+"section": "novelties",
+"title": "Anthropic has delayed training its next frontier model by at least six weeks to raise its safety standards.",
+"text": "In an essay published on 30 November, CEO Dario Amodei writes that pretraining of the next model moved from November to January to improve the security of the model weights and the quality of its alignment, that no incident prompted the delay, and that it will be extended if progress is insufficient by January. Anthropic is moving more than 100 additional technical staff from capability teams to alignment, security, monitoring and safeguards, and has paused the general release of new frontier models until its misuse classifiers improve. The essay also proposes five principles for frontier AI legislation, including mandatory third-party testing.",
+"tags": [
+"tool-claude",
+"regulation",
+"analyse"
+],
+"sources": [
+"Dario Amodei, \"We Must Pace the Frontier, Part 2\"",
+"The Decoder"
+]
+},
+{
 "edition": "2026-w48",
 "label": "Week 48 (20–27 Nov 2026)",
 "type": "weekly",

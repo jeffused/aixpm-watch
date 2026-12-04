@@ -9,9 +9,18 @@ description: "Slides and decks"
 
 *Slides and decks*
 
-4 edition items · 8 archive articles · [all themes](index.md)
+5 edition items · 8 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w49-aws-quick-agent-office-docs" data-aixpm-key="/editions/2026-w49/aws-quick-agent-office-docs/" data-aixpm-date="2026-12-04" data-aixpm-title="Amazon is releasing documents, spreadsheets and slides in which agents edit alongside employees." markdown>
+
+**Amazon is releasing documents, spreadsheets and slides in which agents edit alongside employees.** Quick Docs enters preview in December and Quick Sheets and Quick Slides in January 2027; agents work inside the file with their own cursor, keep data up to date, answer comments and make tracked edits. According to The Decoder, the apps are included in AWS Quick's existing $20 and $40 per-user monthly plans and import and export Word, Excel and PowerPoint files; AWS says the technology behind Quick Docs is used by more than 150,000 Amazon employees each month. [Amazon, 30 Nov 2026](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work) · [The Decoder, 30 Nov 2026](https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#aws-quick-agent-office-docs) · [outil-emergent](outil-emergent.md) · [agents](agents.md) · [deliverable-reports](deliverable-reports.md) · [deliverable-slides](deliverable-slides.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w46-partners-claude-build-decks" data-aixpm-key="/editions/2026-w46/partners-claude-build-decks/" data-aixpm-date="2026-11-10" data-aixpm-title="Partners have Claude build the decks; juniors check them." markdown>
 

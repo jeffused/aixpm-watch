@@ -13,6 +13,7 @@ What happened in AI for enterprise adoption, consulting and project management �
 
 ## Weekly
 
+- [**Week 49 (28 Nov–4 Dec 2026)**](2026-w49.md) — 9 items. Control over AI is being formalised: ESMA will review how investment firms govern their AI in 2027, and Crédit Agricole routes staff-built agents through one internal platform.
 - [**Week 48 (20–27 Nov 2026)**](2026-w48.md) — 10 items. In France, La Poste signed its first AI agreement with four unions, and the AMF found that half of CAC 40 boards have debated AI while bonus targets linked to AI or cybersecurity were met in 95% of cases.
 - [**Week 46 (2–10 Nov 2026)**](2026-w46.md) — 12 items. Two listed companies announced AI-linked job cuts months after ruling them out; both tie the cuts to flatter structures or offshoring rather than to a named AI tool.
 

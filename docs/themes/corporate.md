@@ -9,9 +9,36 @@ description: "Named large organisation"
 
 *Named large organisation*
 
-21 edition items · 47 archive articles · [all themes](index.md)
+24 edition items · 47 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w49-credit-agricole-secur-ia-agents" data-aixpm-key="/editions/2026-w49/credit-agricole-secur-ia-agents/" data-aixpm-date="2026-12-04" data-aixpm-title="Crédit Agricole lets its business teams build and share their own AI agents on an internal platform." markdown>
+
+**Crédit Agricole lets its business teams build and share their own AI agents on an internal platform.** Within a budget of nearly €500 million for AI over 2026–2028, the group's dedicated AI company is rolling out Sécur'IA, built with the French firm Prisme.ai, on which business teams design, use and share agents connected to the information system, with Mistral as model partner. The previous assistant is used regularly by nearly nine in ten trained employees, and the chief data and AI officer, Aldrick Zappellini, cites an agent that checks whether a project or a piece of code is compliant and lists what to improve. La Tribune presents the choice of European vendors and internally deployed tools as a way to avoid shadow AI; the figures are the bank's own and the interview was read only up to its paywall. [La Tribune, 26 Nov 2026](https://www.latribune.fr/article/tech/125018808878414/ia-pour-tous-le-credit-agricole-lance-son-grand-chantier-en-interne-et-bientot-pour-les-clients) · [Boursier.com (Bourse Direct), relaying the group's release, 20 Oct 2026](https://www.boursedirect.fr/fr/actualites/categorie/accords/credit-agricole-accelere-dans-l-ia-boursier-c7094db109110fa20bd99c39d9f69cdcfc45dfc1)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#credit-agricole-secur-ia-agents) · [agents](agents.md) · [shadow-ai](shadow-ai.md) · [gouvernance](gouvernance.md) · [corporate](corporate.md) · [france](france.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w49-slalom-outcome-based-ai-work" data-aixpm-key="/editions/2026-w49/slalom-outcome-based-ai-work/" data-aixpm-date="2026-12-04" data-aixpm-title="Slalom says clients no longer pay for AI pilots and are moving to fixed-price and outcome-based work." markdown>
+
+**Slalom says clients no longer pay for AI pilots and are moving to fixed-price and outcome-based work.** Claire McFarlane, Slalom's director of alliances and partnerships for Australia and New Zealand, told ARN that last year's tolerance for pilots and proofs of concept is gone: "Now there is an absolute mandate on, 'You need to get this into production, and you need to get ROI from it.'" Builds that took a few months may now take a week or less, which moves engagements away from time and materials ("Outcome-based and fixed-price models are becoming increasingly popular"), and she sees new work in AI governance, consumption management and cost control. It is one firm's regional account, given at AWS re:Invent (the journalist was AWS's guest), with no figures. [ARN, 3 Dec 2026](https://www.arnnet.com.au/article/4255436/how-ai-is-changing-the-economics-of-consulting-for-slalom.html)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#slalom-outcome-based-ai-work) · [consulting-model](consulting-model.md) · [cout-cache](cout-cache.md) · [corporate](corporate.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w49-mercedes-hancock-agent-governance" data-aixpm-key="/editions/2026-w49/mercedes-hancock-agent-governance/" data-aixpm-date="2026-12-04" data-aixpm-title="Mercedes-Benz USA applies the same four checks to every agent instead of debating each use case." markdown>
+
+**Mercedes-Benz USA applies the same four checks to every agent instead of debating each use case.** At a Bloomberg summit reported by CIO.com, Mercedes-Benz North America's CIO Daniela Dimitrova said every agent, internal or external, needs a named business owner, explainability, data protection and safety testing before and after deployment: "It's a way we can speed up implementation because we don't have to discuss every use case." John Hancock's CIO Kartik Sakthivel said every agent must start from a defined business problem and that the insurer rebuilt ROI around consumption, asking whether an agent costing $200,000 should do a job a $50,000-a-year intern could handle. These are conference remarks at a vendor-partnered event, and the only result given, thousands of hours a year cut to minutes in dealer support, is Mercedes's own. [CIO.com, 26 Nov 2026](https://www.cio.com/article/4253028/what-cios-use-to-build-an-agentic-enterprise.html)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#mercedes-hancock-agent-governance) · [agents](agents.md) · [gate-review](gate-review.md) · [gouvernance](gouvernance.md) · [cout-cache](cout-cache.md) · [corporate](corporate.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w48-la-poste-ai-union-agreement" data-aixpm-key="/editions/2026-w48/la-poste-ai-union-agreement/" data-aixpm-date="2026-11-27" data-aixpm-title="La Poste writes its AI rules into an agreement with four unions." markdown>
 

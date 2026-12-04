@@ -9,9 +9,18 @@ description: "Risk signal: errors, security incidents, cognitive load, liability
 
 *Risk signal: errors, security incidents, cognitive load, liability*
 
-10 edition items · 8 archive articles · [all themes](index.md)
+11 edition items · 8 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w49-mit-soa-actuarial-ai-signoff" data-aixpm-key="/editions/2026-w49/mit-soa-actuarial-ai-signoff/" data-aixpm-date="2026-12-04" data-aixpm-title="Senior actuaries say AI output strains the rule that a named professional signs off replicable results." markdown>
+
+**Senior actuaries say AI output strains the rule that a named professional signs off replicable results.** A qualitative study by the MIT AI Risk Initiative, funded by the Society of Actuaries Research Institute, interviewed 13 senior leaders at carriers, reinsurers, Big Four firms and professional bodies: non-deterministic, frequently updated models clash with standards that require replicable, explainable results under a named actuary's sign-off. ERGO NEXT's chief actuary Philip Natoli says faster analysis creates "a new bottleneck", because "the actuary still has to stand in front of all of them and be accountable for every one"; leaders also worry that AI is absorbing the entry-level tasks through which juniors built judgment. The sample is small and skewed toward advanced users; the report was read through Insurance Business. [Insurance Business, 2 Dec 2026](https://www.insurancebusinessmag.com/us/news/technology/actuarial-ai-governance-is-lagging-as-adoption-accelerates-mitsoa-study-599627.aspx)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#mit-soa-actuarial-ai-signoff) · [gouvernance-manquante](gouvernance-manquante.md) · [juniors](juniors.md) · [risque](risque.md) · [deliverable-reports](deliverable-reports.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w48-ai-act-fria-draft-template" data-aixpm-key="/editions/2026-w48/ai-act-fria-draft-template/" data-aixpm-date="2026-11-27" data-aixpm-title="The Commission&#x27;s draft template for the AI Act&#x27;s fundamental rights impact assessment is open for comment until 15 January 2027." markdown>
 

@@ -9,9 +9,27 @@ description: "New tool, product feature or tool comparison"
 
 *New tool, product feature or tool comparison*
 
-6 edition items · 2 archive articles · [all themes](index.md)
+8 edition items · 2 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w49-aws-greenlight-agent-rules" data-aixpm-key="/editions/2026-w49/aws-greenlight-agent-rules/" data-aixpm-date="2026-12-04" data-aixpm-title="AWS launched tools that give agents shared business context, enforced rules and spending limits." markdown>
+
+**AWS launched tools that give agents shared business context, enforced rules and spending limits.** At re:Invent, AWS made AWS Context generally available: a graph of a company's data, business terms and rules that teams can review before agents use it, on which 3M says accuracy on its most common questions doubled during the preview. AWS Greenlight, in preview, turns rules written in plain English, such as "refunds over $200 require approval", into checks enforced outside the model, and Amazon Bedrock Gateway, in gated preview, lets administrators set dollar limits on model use by user, group or role. The capability claims are AWS's own, and only AWS Context is generally available. [Amazon, re:Invent 2026 news briefing, 3 Dec 2026](https://aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates) · [The Neuron, 1 Dec 2026](https://theneuron.ai/news/aws-wants-ai-agents-to-have-rules-they-cant-talk-their-way-around/)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#aws-greenlight-agent-rules) · [agents](agents.md) · [gouvernance](gouvernance.md) · [cout-cache](cout-cache.md) · [outil-emergent](outil-emergent.md) · [knowledge-base](knowledge-base.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w49-aws-quick-agent-office-docs" data-aixpm-key="/editions/2026-w49/aws-quick-agent-office-docs/" data-aixpm-date="2026-12-04" data-aixpm-title="Amazon is releasing documents, spreadsheets and slides in which agents edit alongside employees." markdown>
+
+**Amazon is releasing documents, spreadsheets and slides in which agents edit alongside employees.** Quick Docs enters preview in December and Quick Sheets and Quick Slides in January 2027; agents work inside the file with their own cursor, keep data up to date, answer comments and make tracked edits. According to The Decoder, the apps are included in AWS Quick's existing $20 and $40 per-user monthly plans and import and export Word, Excel and PowerPoint files; AWS says the technology behind Quick Docs is used by more than 150,000 Amazon employees each month. [Amazon, 30 Nov 2026](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work) · [The Decoder, 30 Nov 2026](https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#aws-quick-agent-office-docs) · [outil-emergent](outil-emergent.md) · [agents](agents.md) · [deliverable-reports](deliverable-reports.md) · [deliverable-slides](deliverable-slides.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w46-copilot-agents-memory-planner" data-aixpm-key="/editions/2026-w46/copilot-agents-memory-planner/" data-aixpm-date="2026-11-10" data-aixpm-title="Microsoft&#x27;s Copilot agents gain memory, triggers and a Planner link." markdown>
 

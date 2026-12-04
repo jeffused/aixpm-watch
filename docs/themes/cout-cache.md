@@ -9,9 +9,36 @@ description: "Cost of AI: token budgets, inference bills, total cost of ownershi
 
 *Cost of AI: token budgets, inference bills, total cost of ownership*
 
-8 edition items · 4 archive articles · [all themes](index.md)
+11 edition items · 4 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w49-slalom-outcome-based-ai-work" data-aixpm-key="/editions/2026-w49/slalom-outcome-based-ai-work/" data-aixpm-date="2026-12-04" data-aixpm-title="Slalom says clients no longer pay for AI pilots and are moving to fixed-price and outcome-based work." markdown>
+
+**Slalom says clients no longer pay for AI pilots and are moving to fixed-price and outcome-based work.** Claire McFarlane, Slalom's director of alliances and partnerships for Australia and New Zealand, told ARN that last year's tolerance for pilots and proofs of concept is gone: "Now there is an absolute mandate on, 'You need to get this into production, and you need to get ROI from it.'" Builds that took a few months may now take a week or less, which moves engagements away from time and materials ("Outcome-based and fixed-price models are becoming increasingly popular"), and she sees new work in AI governance, consumption management and cost control. It is one firm's regional account, given at AWS re:Invent (the journalist was AWS's guest), with no figures. [ARN, 3 Dec 2026](https://www.arnnet.com.au/article/4255436/how-ai-is-changing-the-economics-of-consulting-for-slalom.html)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#slalom-outcome-based-ai-work) · [consulting-model](consulting-model.md) · [cout-cache](cout-cache.md) · [corporate](corporate.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w49-mercedes-hancock-agent-governance" data-aixpm-key="/editions/2026-w49/mercedes-hancock-agent-governance/" data-aixpm-date="2026-12-04" data-aixpm-title="Mercedes-Benz USA applies the same four checks to every agent instead of debating each use case." markdown>
+
+**Mercedes-Benz USA applies the same four checks to every agent instead of debating each use case.** At a Bloomberg summit reported by CIO.com, Mercedes-Benz North America's CIO Daniela Dimitrova said every agent, internal or external, needs a named business owner, explainability, data protection and safety testing before and after deployment: "It's a way we can speed up implementation because we don't have to discuss every use case." John Hancock's CIO Kartik Sakthivel said every agent must start from a defined business problem and that the insurer rebuilt ROI around consumption, asking whether an agent costing $200,000 should do a job a $50,000-a-year intern could handle. These are conference remarks at a vendor-partnered event, and the only result given, thousands of hours a year cut to minutes in dealer support, is Mercedes's own. [CIO.com, 26 Nov 2026](https://www.cio.com/article/4253028/what-cios-use-to-build-an-agentic-enterprise.html)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#mercedes-hancock-agent-governance) · [agents](agents.md) · [gate-review](gate-review.md) · [gouvernance](gouvernance.md) · [cout-cache](cout-cache.md) · [corporate](corporate.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w49-aws-greenlight-agent-rules" data-aixpm-key="/editions/2026-w49/aws-greenlight-agent-rules/" data-aixpm-date="2026-12-04" data-aixpm-title="AWS launched tools that give agents shared business context, enforced rules and spending limits." markdown>
+
+**AWS launched tools that give agents shared business context, enforced rules and spending limits.** At re:Invent, AWS made AWS Context generally available: a graph of a company's data, business terms and rules that teams can review before agents use it, on which 3M says accuracy on its most common questions doubled during the preview. AWS Greenlight, in preview, turns rules written in plain English, such as "refunds over $200 require approval", into checks enforced outside the model, and Amazon Bedrock Gateway, in gated preview, lets administrators set dollar limits on model use by user, group or role. The capability claims are AWS's own, and only AWS Context is generally available. [Amazon, re:Invent 2026 news briefing, 3 Dec 2026](https://aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates) · [The Neuron, 1 Dec 2026](https://theneuron.ai/news/aws-wants-ai-agents-to-have-rules-they-cant-talk-their-way-around/)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#aws-greenlight-agent-rules) · [agents](agents.md) · [gouvernance](gouvernance.md) · [cout-cache](cout-cache.md) · [outil-emergent](outil-emergent.md) · [knowledge-base](knowledge-base.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w48-openai-gpt-6-2-rollout" data-aixpm-key="/editions/2026-w48/openai-gpt-6-2-rollout/" data-aixpm-date="2026-11-27" data-aixpm-title="OpenAI rolled GPT-6.2 into ChatGPT, tightened its quotas and began testing inference it cannot read." markdown>
 

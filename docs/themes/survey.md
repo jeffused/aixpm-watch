@@ -9,9 +9,18 @@ description: "Survey or statistical data"
 
 *Survey or statistical data*
 
-16 edition items · 0 archive articles · [all themes](index.md)
+17 edition items · 0 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w49-ecb-workplace-ai-survey" data-aixpm-key="/editions/2026-w49/ecb-workplace-ai-survey/" data-aixpm-date="2026-12-04" data-aixpm-title="In the euro area, 44% of workers use AI weekly, and checking its output is the main reason others see no gain." markdown>
+
+**In the euro area, 44% of workers use AI weekly, and checking its output is the main reason others see no gain.** The ECB's Consumer Expectations Survey puts weekly AI use at work at 44% of employed consumers in August 2026, with about 18% using it daily. Among users, 56% say AI increases the amount of work they complete and 47% its quality; among those reporting no increase, the most cited reason is the time needed to check or correct AI-generated results. Skills gaps and privacy and security concerns are the main barriers for non-users (data from June 2025), and the ECB calls for clear employer policies on safe use and access to approved tools; the gains are self-reported perceptions, not measured productivity. [ECB Blog, 27 Nov 2026](https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261127~81118f8ec0.en.html)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#ecb-workplace-ai-survey) · [survey](survey.md) · [friction-praticien](friction-praticien.md) · [enabler-ai-policy](enabler-ai-policy.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w48-amf-cac40-boards-ai" data-aixpm-key="/editions/2026-w48/amf-cac40-boards-ai/" data-aixpm-date="2026-11-27" data-aixpm-title="Half of CAC 40 boards say they have debated AI, and bonus targets tied to it are almost always met." markdown>
 

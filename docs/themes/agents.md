@@ -9,9 +9,45 @@ description: "AI agents: deployments in organisations, agent products, multi-age
 
 *AI agents: deployments in organisations, agent products, multi-agent work, agent incidents and controls*
 
-18 edition items · 0 archive articles · [all themes](index.md)
+22 edition items · 0 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w49-credit-agricole-secur-ia-agents" data-aixpm-key="/editions/2026-w49/credit-agricole-secur-ia-agents/" data-aixpm-date="2026-12-04" data-aixpm-title="Crédit Agricole lets its business teams build and share their own AI agents on an internal platform." markdown>
+
+**Crédit Agricole lets its business teams build and share their own AI agents on an internal platform.** Within a budget of nearly €500 million for AI over 2026–2028, the group's dedicated AI company is rolling out Sécur'IA, built with the French firm Prisme.ai, on which business teams design, use and share agents connected to the information system, with Mistral as model partner. The previous assistant is used regularly by nearly nine in ten trained employees, and the chief data and AI officer, Aldrick Zappellini, cites an agent that checks whether a project or a piece of code is compliant and lists what to improve. La Tribune presents the choice of European vendors and internally deployed tools as a way to avoid shadow AI; the figures are the bank's own and the interview was read only up to its paywall. [La Tribune, 26 Nov 2026](https://www.latribune.fr/article/tech/125018808878414/ia-pour-tous-le-credit-agricole-lance-son-grand-chantier-en-interne-et-bientot-pour-les-clients) · [Boursier.com (Bourse Direct), relaying the group's release, 20 Oct 2026](https://www.boursedirect.fr/fr/actualites/categorie/accords/credit-agricole-accelere-dans-l-ia-boursier-c7094db109110fa20bd99c39d9f69cdcfc45dfc1)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#credit-agricole-secur-ia-agents) · [agents](agents.md) · [shadow-ai](shadow-ai.md) · [gouvernance](gouvernance.md) · [corporate](corporate.md) · [france](france.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w49-mercedes-hancock-agent-governance" data-aixpm-key="/editions/2026-w49/mercedes-hancock-agent-governance/" data-aixpm-date="2026-12-04" data-aixpm-title="Mercedes-Benz USA applies the same four checks to every agent instead of debating each use case." markdown>
+
+**Mercedes-Benz USA applies the same four checks to every agent instead of debating each use case.** At a Bloomberg summit reported by CIO.com, Mercedes-Benz North America's CIO Daniela Dimitrova said every agent, internal or external, needs a named business owner, explainability, data protection and safety testing before and after deployment: "It's a way we can speed up implementation because we don't have to discuss every use case." John Hancock's CIO Kartik Sakthivel said every agent must start from a defined business problem and that the insurer rebuilt ROI around consumption, asking whether an agent costing $200,000 should do a job a $50,000-a-year intern could handle. These are conference remarks at a vendor-partnered event, and the only result given, thousands of hours a year cut to minutes in dealer support, is Mercedes's own. [CIO.com, 26 Nov 2026](https://www.cio.com/article/4253028/what-cios-use-to-build-an-agentic-enterprise.html)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#mercedes-hancock-agent-governance) · [agents](agents.md) · [gate-review](gate-review.md) · [gouvernance](gouvernance.md) · [cout-cache](cout-cache.md) · [corporate](corporate.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w49-aws-greenlight-agent-rules" data-aixpm-key="/editions/2026-w49/aws-greenlight-agent-rules/" data-aixpm-date="2026-12-04" data-aixpm-title="AWS launched tools that give agents shared business context, enforced rules and spending limits." markdown>
+
+**AWS launched tools that give agents shared business context, enforced rules and spending limits.** At re:Invent, AWS made AWS Context generally available: a graph of a company's data, business terms and rules that teams can review before agents use it, on which 3M says accuracy on its most common questions doubled during the preview. AWS Greenlight, in preview, turns rules written in plain English, such as "refunds over $200 require approval", into checks enforced outside the model, and Amazon Bedrock Gateway, in gated preview, lets administrators set dollar limits on model use by user, group or role. The capability claims are AWS's own, and only AWS Context is generally available. [Amazon, re:Invent 2026 news briefing, 3 Dec 2026](https://aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates) · [The Neuron, 1 Dec 2026](https://theneuron.ai/news/aws-wants-ai-agents-to-have-rules-they-cant-talk-their-way-around/)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#aws-greenlight-agent-rules) · [agents](agents.md) · [gouvernance](gouvernance.md) · [cout-cache](cout-cache.md) · [outil-emergent](outil-emergent.md) · [knowledge-base](knowledge-base.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w49-aws-quick-agent-office-docs" data-aixpm-key="/editions/2026-w49/aws-quick-agent-office-docs/" data-aixpm-date="2026-12-04" data-aixpm-title="Amazon is releasing documents, spreadsheets and slides in which agents edit alongside employees." markdown>
+
+**Amazon is releasing documents, spreadsheets and slides in which agents edit alongside employees.** Quick Docs enters preview in December and Quick Sheets and Quick Slides in January 2027; agents work inside the file with their own cursor, keep data up to date, answer comments and make tracked edits. According to The Decoder, the apps are included in AWS Quick's existing $20 and $40 per-user monthly plans and import and export Word, Excel and PowerPoint files; AWS says the technology behind Quick Docs is used by more than 150,000 Amazon employees each month. [Amazon, 30 Nov 2026](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work) · [The Decoder, 30 Nov 2026](https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/)
+
+[Week 49 (28 Nov–4 Dec 2026)](../editions/2026-w49.md#aws-quick-agent-office-docs) · [outil-emergent](outil-emergent.md) · [agents](agents.md) · [deliverable-reports](deliverable-reports.md) · [deliverable-slides](deliverable-slides.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w46-dbs-governs-ai-agents" data-aixpm-key="/editions/2026-w46/dbs-governs-ai-agents/" data-aixpm-date="2026-11-10" data-aixpm-title="DBS governs its AI agents like a workforce, through an &quot;agentic control plane&quot;." markdown>
 
