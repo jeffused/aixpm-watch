@@ -9,9 +9,45 @@ description: "AI agents: deployments in organisations, agent products, multi-age
 
 *AI agents: deployments in organisations, agent products, multi-agent work, agent incidents and controls*
 
-22 edition items · 0 archive articles · [all themes](index.md)
+26 edition items · 0 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w50-ey-agent-checking-burden" data-aixpm-key="/editions/2026-w50/ey-agent-checking-burden/" data-aixpm-date="2026-12-11" data-aixpm-title="EY finds 95% of employees use AI, but 58% say checking an agent&#x27;s work takes more effort than doing it." markdown>
+
+**EY finds 95% of employees use AI, but 58% say checking an agent's work takes more effort than doing it.** The 2026 Work Reimagined study surveyed 21,500 employees in more than 70 countries in August and September: 68% now use AI daily, against 23% in 2024, but only 35% have seen workflows redesigned alongside it. The Register reports that 46% understand their organisation's AI vision and strategy. The answers are self-reported, and EY sells the work redesign it recommends; the 58% and 46% figures were read in The Register, the others on EY's page. [EY, Work Reimagined 2026, 9 Dec 2026](https://www.ey.com/en_gl/insights/workforce/work-reimagined-survey) · [The Register, 9 Dec 2026](https://www.theregister.com/ai-and-ml/2026/12/09/ai-agents-promise-less-work-but-workers-beg-to-differ/5315621)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#ey-agent-checking-burden) · [survey](survey.md) · [friction-praticien](friction-praticien.md) · [agents](agents.md) · [change-management](change-management.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w50-cigref-agentic-portfolio-governance" data-aixpm-key="/editions/2026-w50/cigref-agentic-portfolio-governance/" data-aixpm-date="2026-12-11" data-aixpm-title="France&#x27;s large-company CIOs recommend running AI agents as a short, regularly reviewed portfolio." markdown>
+
+**France's large-company CIOs recommend running AI agents as a short, regularly reviewed portfolio.** A Cigref working group led by the group CIOs of VINCI and LVMH advises taking a few use cases through to production instead of multiplying proofs of concept. Several members review the portfolio monthly or quarterly and run an "AI readiness check" on risk, GDPR and security before development; the report also asks for one submission channel, cost tracking per agent and a named person in charge of each agent. Some members already have several thousand agents in production, and Cigref found no standard governance model; the report gathers members' practices and does not measure results. [Cigref, 8 Dec 2026](https://www.cigref.fr/deploying-agentic-ai-at-scale-governance-architectures-and-operational-models) · [Cigref, full report (PDF), Dec 2026](https://www.cigref.fr/wp/wp-content/uploads/2026/12/Cigref-Agentic-AI-at-scale-December-2026.pdf)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#cigref-agentic-portfolio-governance) · [portfolio](portfolio.md) · [gate-review](gate-review.md) · [agents](agents.md) · [gouvernance](gouvernance.md) · [france](france.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w50-google-gemini-agent-minis" data-aixpm-key="/editions/2026-w50/google-gemini-agent-minis/" data-aixpm-date="2026-12-11" data-aixpm-title="Google is opening its Gemini work agent to companies of every size, with AI coworkers that have their own email address." markdown>
+
+**Google is opening its Gemini work agent to companies of every size, with AI coworkers that have their own email address.** The phased global rollout began on 9 December on web and mobile; the agent keeps working in the cloud and connects to Microsoft 365, Teams, Jira, Salesforce and ServiceNow. New "minis", in preview, take on standing responsibilities: a team mini gets its own Workspace account, sees only what is shared with it, has a human owner and asks for approval before sensitive actions. Administrators can also enable Claude models, with OpenAI's to follow in preview; the descriptions are Google's own. [Google Cloud, 9 Dec 2026](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent) · [ITdaily, 9 Dec 2026](https://itdaily.com/blogs/software/google-gemini-agent-worldwide-rollout-businesses/)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#google-gemini-agent-minis) · [agents](agents.md) · [outil-emergent](outil-emergent.md) · [tool-gemini](tool-gemini.md) · [gouvernance](gouvernance.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w50-anthropic-claude-duet-launch" data-aixpm-key="/editions/2026-w50/anthropic-claude-duet-launch/" data-aixpm-date="2026-12-11" data-aixpm-title="Anthropic launched Claude Duet, an agent that starts work without being asked, but not yet in Europe." markdown>
+
+**Anthropic launched Claude Duet, an agent that starts work without being asked, but not yet in Europe.** Out of research preview since 10 December, Duet checks connected tools such as email and calendar, sends a morning brief and prepares drafts, slides or prototypes for review. Anthropic says it now asks about a third less often before routine work and still seeks approval for higher-risk actions such as payments and deletions. It is open to Pro, Max, Ultra and Team plans in more than 150 countries; the EEA, the UK and Switzerland are to come next, with no date given, and Enterprise customers can request a private beta. [Anthropic, 10 Dec 2026](https://claude.com/resources/articles/claude-duet-waitlist-lifted) · [The Decoder, 10 Dec 2026](https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#anthropic-claude-duet-launch) · [agents](agents.md) · [outil-emergent](outil-emergent.md) · [tool-claude](tool-claude.md) · [meetings](meetings.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w49-credit-agricole-secur-ia-agents" data-aixpm-key="/editions/2026-w49/credit-agricole-secur-ia-agents/" data-aixpm-date="2026-12-04" data-aixpm-title="Crédit Agricole lets its business teams build and share their own AI agents on an internal platform." markdown>
 

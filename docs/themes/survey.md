@@ -9,9 +9,36 @@ description: "Survey or statistical data"
 
 *Survey or statistical data*
 
-17 edition items · 0 archive articles · [all themes](index.md)
+20 edition items · 0 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w50-ey-agent-checking-burden" data-aixpm-key="/editions/2026-w50/ey-agent-checking-burden/" data-aixpm-date="2026-12-11" data-aixpm-title="EY finds 95% of employees use AI, but 58% say checking an agent&#x27;s work takes more effort than doing it." markdown>
+
+**EY finds 95% of employees use AI, but 58% say checking an agent's work takes more effort than doing it.** The 2026 Work Reimagined study surveyed 21,500 employees in more than 70 countries in August and September: 68% now use AI daily, against 23% in 2024, but only 35% have seen workflows redesigned alongside it. The Register reports that 46% understand their organisation's AI vision and strategy. The answers are self-reported, and EY sells the work redesign it recommends; the 58% and 46% figures were read in The Register, the others on EY's page. [EY, Work Reimagined 2026, 9 Dec 2026](https://www.ey.com/en_gl/insights/workforce/work-reimagined-survey) · [The Register, 9 Dec 2026](https://www.theregister.com/ai-and-ml/2026/12/09/ai-agents-promise-less-work-but-workers-beg-to-differ/5315621)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#ey-agent-checking-burden) · [survey](survey.md) · [friction-praticien](friction-praticien.md) · [agents](agents.md) · [change-management](change-management.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w50-jpmorgan-small-business-revenue" data-aixpm-key="/editions/2026-w50/jpmorgan-small-business-revenue/" data-aixpm-date="2026-12-11" data-aixpm-title="US small businesses that use AI regularly grew their revenue and their costs together." markdown>
+
+**US small businesses that use AI regularly grew their revenue and their costs together.** The JPMorganChase Institute analysed transaction data from about 124,000 firms: regular paying AI users earned about $47,000 more in the first year, or 4% of prior annual revenue, than firms that tried AI without using it regularly. By 18 months both revenue and expenses were roughly 7% higher, which the authors read as scaling up rather than cost-cutting. Firms aged eight years or more showed no statistically significant revenue gain; the data is observed rather than self-reported, but the comparison is not a controlled experiment. [JPMorganChase Institute, 3 Dec 2026](https://www.jpmorganchase.com/institute/all-topics/business-growth-and-entrepreneurship/scaling-up-estimating-small-business-financials-after-ai-use)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#jpmorgan-small-business-revenue) · [roi-chiffre](roi-chiffre.md) · [survey](survey.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w50-harbor-law-firm-ai-savings" data-aixpm-key="/editions/2026-w50/harbor-law-firm-ai-savings/" data-aixpm-date="2026-12-11" data-aixpm-title="Only 13% of corporate law departments have seen cost savings from their law firms&#x27; use of AI." markdown>
+
+**Only 13% of corporate law departments have seen cost savings from their law firms' use of AI.** In Harbor's 23rd annual survey, 62% say it is too early to assess the effect and 31% see no measurable impact, while 47% expect to spend more on outside counsel, up from 37%. Clients are responding by keeping work in-house (79% of departments) and using alternative fee arrangements (71%). Harbor's Stacie Neeter says work that took 10 hours may now take six, but that AI "hasn't fundamentally changed pricing yet". Harbor sells services to the legal industry, and respondents could give several answers on AI impact. [Harbor, 3 Dec 2026](https://harborglobal.com/about/press-releases/harbor-2026-law-department-survey-finds-outside-counsel-spend-rising-even-as-few-law-departments-plan-to-send-firms-more-work/)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#harbor-law-firm-ai-savings) · [consulting-model](consulting-model.md) · [survey](survey.md) · [roi-chiffre](roi-chiffre.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w49-ecb-workplace-ai-survey" data-aixpm-key="/editions/2026-w49/ecb-workplace-ai-survey/" data-aixpm-date="2026-12-04" data-aixpm-title="In the euro area, 44% of workers use AI weekly, and checking its output is the main reason others see no gain." markdown>
 

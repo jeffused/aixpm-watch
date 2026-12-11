@@ -9,9 +9,18 @@ description: "Client confidentiality, data leakage"
 
 *Client confidentiality, data leakage*
 
-3 edition items · 6 archive articles · [all themes](index.md)
+4 edition items · 6 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w50-openai-anthropic-encryption-weaknesses" data-aixpm-key="/editions/2026-w50/openai-anthropic-encryption-weaknesses/" data-aixpm-date="2026-12-11" data-aixpm-title="OpenAI and Anthropic say unreleased models helped reveal weaknesses in internet encryption." markdown>
+
+**OpenAI and Anthropic say unreleased models helped reveal weaknesses in internet encryption.** In a joint statement on 5 December, the two labs say researchers testing unreleased models separately found weaknesses in some of the cryptography that protects the internet, that there is no immediate threat to the public, and that post-quantum standards are not affected. Both are bringing their own migration to those standards forward to the first half of 2027. The US NSA has told operators of national security systems to speed up their own move, and eight technology companies urged organisations to do the same; the methods are not published, so the findings cannot be checked independently. [OpenAI, joint statement with Anthropic, 5 Dec 2026](https://openai.com/index/joint-statement-recent-advances-cryptography) · [The Hacker News, 3 Dec 2026](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#openai-anthropic-encryption-weaknesses) · [risque](risque.md) · [enabler-confidentialite](enabler-confidentialite.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w48-openai-gpt-6-2-rollout" data-aixpm-key="/editions/2026-w48/openai-gpt-6-2-rollout/" data-aixpm-date="2026-11-27" data-aixpm-title="OpenAI rolled GPT-6.2 into ChatGPT, tightened its quotas and began testing inference it cannot read." markdown>
 

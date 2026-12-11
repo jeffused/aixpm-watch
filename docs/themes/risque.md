@@ -9,9 +9,27 @@ description: "Risk signal: errors, security incidents, cognitive load, liability
 
 *Risk signal: errors, security incidents, cognitive load, liability*
 
-11 edition items · 8 archive articles · [all themes](index.md)
+13 edition items · 8 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w50-doj-ai-compliance-memo" data-aixpm-key="/editions/2026-w50/doj-ai-compliance-memo/" data-aixpm-date="2026-12-11" data-aixpm-title="US prosecutors will ask companies what their AI was authorised to do, and a policy alone will not protect them." markdown>
+
+**US prosecutors will ask companies what their AI was authorised to do, and a policy alone will not protect them.** A Justice Department memo of 3 December tells prosecutors how to evaluate compliance programmes at companies that develop, deploy or use AI. According to the law firm Crowell & Moring, they will look at who approved and supervised a system, whether independent staff can reconstruct its actions, whether it can be restricted or switched off, and whether managers rewarded bypassing controls. The memo creates no new legal obligation, and unexpected behaviour by an agent does not by itself establish criminal liability; the memo was read through the firm's alert. [Crowell & Moring, 7 Dec 2026](https://www.crowell.com/en/insights/client-alerts/under-new-corporate-compliance-guidance-prosecutors-will-assess-companies-ai-guardrails-oversight-and-controls)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#doj-ai-compliance-memo) · [regulation](regulation.md) · [gouvernance](gouvernance.md) · [enabler-ai-policy](enabler-ai-policy.md) · [risque](risque.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w50-openai-anthropic-encryption-weaknesses" data-aixpm-key="/editions/2026-w50/openai-anthropic-encryption-weaknesses/" data-aixpm-date="2026-12-11" data-aixpm-title="OpenAI and Anthropic say unreleased models helped reveal weaknesses in internet encryption." markdown>
+
+**OpenAI and Anthropic say unreleased models helped reveal weaknesses in internet encryption.** In a joint statement on 5 December, the two labs say researchers testing unreleased models separately found weaknesses in some of the cryptography that protects the internet, that there is no immediate threat to the public, and that post-quantum standards are not affected. Both are bringing their own migration to those standards forward to the first half of 2027. The US NSA has told operators of national security systems to speed up their own move, and eight technology companies urged organisations to do the same; the methods are not published, so the findings cannot be checked independently. [OpenAI, joint statement with Anthropic, 5 Dec 2026](https://openai.com/index/joint-statement-recent-advances-cryptography) · [The Hacker News, 3 Dec 2026](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#openai-anthropic-encryption-weaknesses) · [risque](risque.md) · [enabler-confidentialite](enabler-confidentialite.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w49-mit-soa-actuarial-ai-signoff" data-aixpm-key="/editions/2026-w49/mit-soa-actuarial-ai-signoff/" data-aixpm-date="2026-12-04" data-aixpm-title="Senior actuaries say AI output strains the rule that a named professional signs off replicable results." markdown>
 

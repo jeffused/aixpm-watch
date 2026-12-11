@@ -9,9 +9,18 @@ description: "Junior roles, entry-level hiring, how skills are built"
 
 *Junior roles, entry-level hiring, how skills are built*
 
-6 edition items · 0 archive articles · [all themes](index.md)
+7 edition items · 0 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w50-accenture-uk-day-zero" data-aixpm-key="/editions/2026-w50/accenture-uk-day-zero/" data-aixpm-date="2026-12-11" data-aixpm-title="Accenture&#x27;s UK chief says its teams now reach clients with 12 weeks of work already done." markdown>
+
+**Accenture's UK chief says its teams now reach clients with 12 weeks of work already done.** Matt Prebble told City AM that a consultant's focus used to be the first 12 weeks at the client, whereas now "We come on day zero with 12 weeks' work already done for our clients so that they can move faster." Accenture analysed the tasks in each role and redesigned many of them, and is moving from advice to teams that build software and process models inside clients; Prebble says it hired "significantly more" analysts and early-level apprentices this year than last, and calls AI used purely to cut costs unsustainable. These are the firm's own claims, with no client named and no figure for returns. [City AM, 9 Dec 2026](https://www.cityam.com/cost-cutting-with-ai-is-not-a-winning-strategy-warns-accenture-chief-executive/)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#accenture-uk-day-zero) · [consulting-model](consulting-model.md) · [juniors](juniors.md) · [transformation-workforce](transformation-workforce.md) · [corporate](corporate.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w49-mit-soa-actuarial-ai-signoff" data-aixpm-key="/editions/2026-w49/mit-soa-actuarial-ai-signoff/" data-aixpm-date="2026-12-04" data-aixpm-title="Senior actuaries say AI output strains the rule that a named professional signs off replicable results." markdown>
 

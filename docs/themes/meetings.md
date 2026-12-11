@@ -9,9 +9,18 @@ description: "Meetings, minutes, transcription"
 
 *Meetings, minutes, transcription*
 
-2 edition items · 5 archive articles · [all themes](index.md)
+3 edition items · 5 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w50-anthropic-claude-duet-launch" data-aixpm-key="/editions/2026-w50/anthropic-claude-duet-launch/" data-aixpm-date="2026-12-11" data-aixpm-title="Anthropic launched Claude Duet, an agent that starts work without being asked, but not yet in Europe." markdown>
+
+**Anthropic launched Claude Duet, an agent that starts work without being asked, but not yet in Europe.** Out of research preview since 10 December, Duet checks connected tools such as email and calendar, sends a morning brief and prepares drafts, slides or prototypes for review. Anthropic says it now asks about a third less often before routine work and still seeks approval for higher-risk actions such as payments and deletions. It is open to Pro, Max, Ultra and Team plans in more than 150 countries; the EEA, the UK and Switzerland are to come next, with no date given, and Enterprise customers can request a private beta. [Anthropic, 10 Dec 2026](https://claude.com/resources/articles/claude-duet-waitlist-lifted) · [The Decoder, 10 Dec 2026](https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#anthropic-claude-duet-launch) · [agents](agents.md) · [outil-emergent](outil-emergent.md) · [tool-claude](tool-claude.md) · [meetings](meetings.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-08-nhs-ai-scribes-errors" data-aixpm-key="/editions/2026-08/nhs-ai-scribes-errors/" data-aixpm-date="2026-08-31" data-aixpm-title="NHS AI scribes get drug names and diagnoses wrong, and patients are the ones catching it." markdown>
 

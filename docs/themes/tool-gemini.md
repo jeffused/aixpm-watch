@@ -9,9 +9,18 @@ description: "Gemini (Google)"
 
 *Gemini (Google)*
 
-4 edition items · 0 archive articles · [all themes](index.md)
+5 edition items · 0 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w50-google-gemini-agent-minis" data-aixpm-key="/editions/2026-w50/google-gemini-agent-minis/" data-aixpm-date="2026-12-11" data-aixpm-title="Google is opening its Gemini work agent to companies of every size, with AI coworkers that have their own email address." markdown>
+
+**Google is opening its Gemini work agent to companies of every size, with AI coworkers that have their own email address.** The phased global rollout began on 9 December on web and mobile; the agent keeps working in the cloud and connects to Microsoft 365, Teams, Jira, Salesforce and ServiceNow. New "minis", in preview, take on standing responsibilities: a team mini gets its own Workspace account, sees only what is shared with it, has a human owner and asks for approval before sensitive actions. Administrators can also enable Claude models, with OpenAI's to follow in preview; the descriptions are Google's own. [Google Cloud, 9 Dec 2026](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent) · [ITdaily, 9 Dec 2026](https://itdaily.com/blogs/software/google-gemini-agent-worldwide-rollout-businesses/)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#google-gemini-agent-minis) · [agents](agents.md) · [outil-emergent](outil-emergent.md) · [tool-gemini](tool-gemini.md) · [gouvernance](gouvernance.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-10-google-gemini-work-agent" data-aixpm-key="/editions/2026-10/google-gemini-work-agent/" data-aixpm-date="2026-10-31" data-aixpm-title="Google launches one work agent that routes jobs to Gemini or Claude models." markdown>
 

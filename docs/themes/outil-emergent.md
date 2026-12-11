@@ -9,9 +9,27 @@ description: "New tool, product feature or tool comparison"
 
 *New tool, product feature or tool comparison*
 
-8 edition items · 2 archive articles · [all themes](index.md)
+10 edition items · 2 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w50-google-gemini-agent-minis" data-aixpm-key="/editions/2026-w50/google-gemini-agent-minis/" data-aixpm-date="2026-12-11" data-aixpm-title="Google is opening its Gemini work agent to companies of every size, with AI coworkers that have their own email address." markdown>
+
+**Google is opening its Gemini work agent to companies of every size, with AI coworkers that have their own email address.** The phased global rollout began on 9 December on web and mobile; the agent keeps working in the cloud and connects to Microsoft 365, Teams, Jira, Salesforce and ServiceNow. New "minis", in preview, take on standing responsibilities: a team mini gets its own Workspace account, sees only what is shared with it, has a human owner and asks for approval before sensitive actions. Administrators can also enable Claude models, with OpenAI's to follow in preview; the descriptions are Google's own. [Google Cloud, 9 Dec 2026](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent) · [ITdaily, 9 Dec 2026](https://itdaily.com/blogs/software/google-gemini-agent-worldwide-rollout-businesses/)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#google-gemini-agent-minis) · [agents](agents.md) · [outil-emergent](outil-emergent.md) · [tool-gemini](tool-gemini.md) · [gouvernance](gouvernance.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w50-anthropic-claude-duet-launch" data-aixpm-key="/editions/2026-w50/anthropic-claude-duet-launch/" data-aixpm-date="2026-12-11" data-aixpm-title="Anthropic launched Claude Duet, an agent that starts work without being asked, but not yet in Europe." markdown>
+
+**Anthropic launched Claude Duet, an agent that starts work without being asked, but not yet in Europe.** Out of research preview since 10 December, Duet checks connected tools such as email and calendar, sends a morning brief and prepares drafts, slides or prototypes for review. Anthropic says it now asks about a third less often before routine work and still seeks approval for higher-risk actions such as payments and deletions. It is open to Pro, Max, Ultra and Team plans in more than 150 countries; the EEA, the UK and Switzerland are to come next, with no date given, and Enterprise customers can request a private beta. [Anthropic, 10 Dec 2026](https://claude.com/resources/articles/claude-duet-waitlist-lifted) · [The Decoder, 10 Dec 2026](https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#anthropic-claude-duet-launch) · [agents](agents.md) · [outil-emergent](outil-emergent.md) · [tool-claude](tool-claude.md) · [meetings](meetings.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w49-aws-greenlight-agent-rules" data-aixpm-key="/editions/2026-w49/aws-greenlight-agent-rules/" data-aixpm-date="2026-12-04" data-aixpm-title="AWS launched tools that give agents shared business context, enforced rules and spending limits." markdown>
 

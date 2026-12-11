@@ -9,9 +9,27 @@ description: "Concrete figure cited"
 
 *Concrete figure cited*
 
-11 edition items · 22 archive articles · [all themes](index.md)
+13 edition items · 22 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w50-jpmorgan-small-business-revenue" data-aixpm-key="/editions/2026-w50/jpmorgan-small-business-revenue/" data-aixpm-date="2026-12-11" data-aixpm-title="US small businesses that use AI regularly grew their revenue and their costs together." markdown>
+
+**US small businesses that use AI regularly grew their revenue and their costs together.** The JPMorganChase Institute analysed transaction data from about 124,000 firms: regular paying AI users earned about $47,000 more in the first year, or 4% of prior annual revenue, than firms that tried AI without using it regularly. By 18 months both revenue and expenses were roughly 7% higher, which the authors read as scaling up rather than cost-cutting. Firms aged eight years or more showed no statistically significant revenue gain; the data is observed rather than self-reported, but the comparison is not a controlled experiment. [JPMorganChase Institute, 3 Dec 2026](https://www.jpmorganchase.com/institute/all-topics/business-growth-and-entrepreneurship/scaling-up-estimating-small-business-financials-after-ai-use)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#jpmorgan-small-business-revenue) · [roi-chiffre](roi-chiffre.md) · [survey](survey.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w50-harbor-law-firm-ai-savings" data-aixpm-key="/editions/2026-w50/harbor-law-firm-ai-savings/" data-aixpm-date="2026-12-11" data-aixpm-title="Only 13% of corporate law departments have seen cost savings from their law firms&#x27; use of AI." markdown>
+
+**Only 13% of corporate law departments have seen cost savings from their law firms' use of AI.** In Harbor's 23rd annual survey, 62% say it is too early to assess the effect and 31% see no measurable impact, while 47% expect to spend more on outside counsel, up from 37%. Clients are responding by keeping work in-house (79% of departments) and using alternative fee arrangements (71%). Harbor's Stacie Neeter says work that took 10 hours may now take six, but that AI "hasn't fundamentally changed pricing yet". Harbor sells services to the legal industry, and respondents could give several answers on AI impact. [Harbor, 3 Dec 2026](https://harborglobal.com/about/press-releases/harbor-2026-law-department-survey-finds-outside-counsel-spend-rising-even-as-few-law-departments-plan-to-send-firms-more-work/)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#harbor-law-firm-ai-savings) · [consulting-model](consulting-model.md) · [survey](survey.md) · [roi-chiffre](roi-chiffre.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w48-bis-eib-ai-productivity-europe" data-aixpm-key="/editions/2026-w48/bis-eib-ai-productivity-europe/" data-aixpm-date="2026-11-27" data-aixpm-title="AI adoption raised European firms&#x27; productivity by about 4%, and only medium and large firms gained." markdown>
 

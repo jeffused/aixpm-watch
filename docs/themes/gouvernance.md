@@ -9,9 +9,36 @@ description: "AI governance in place: policy, controls, accountability"
 
 *AI governance in place: policy, controls, accountability*
 
-11 edition items · 12 archive articles · [all themes](index.md)
+14 edition items · 12 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w50-doj-ai-compliance-memo" data-aixpm-key="/editions/2026-w50/doj-ai-compliance-memo/" data-aixpm-date="2026-12-11" data-aixpm-title="US prosecutors will ask companies what their AI was authorised to do, and a policy alone will not protect them." markdown>
+
+**US prosecutors will ask companies what their AI was authorised to do, and a policy alone will not protect them.** A Justice Department memo of 3 December tells prosecutors how to evaluate compliance programmes at companies that develop, deploy or use AI. According to the law firm Crowell & Moring, they will look at who approved and supervised a system, whether independent staff can reconstruct its actions, whether it can be restricted or switched off, and whether managers rewarded bypassing controls. The memo creates no new legal obligation, and unexpected behaviour by an agent does not by itself establish criminal liability; the memo was read through the firm's alert. [Crowell & Moring, 7 Dec 2026](https://www.crowell.com/en/insights/client-alerts/under-new-corporate-compliance-guidance-prosecutors-will-assess-companies-ai-guardrails-oversight-and-controls)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#doj-ai-compliance-memo) · [regulation](regulation.md) · [gouvernance](gouvernance.md) · [enabler-ai-policy](enabler-ai-policy.md) · [risque](risque.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w50-cigref-agentic-portfolio-governance" data-aixpm-key="/editions/2026-w50/cigref-agentic-portfolio-governance/" data-aixpm-date="2026-12-11" data-aixpm-title="France&#x27;s large-company CIOs recommend running AI agents as a short, regularly reviewed portfolio." markdown>
+
+**France's large-company CIOs recommend running AI agents as a short, regularly reviewed portfolio.** A Cigref working group led by the group CIOs of VINCI and LVMH advises taking a few use cases through to production instead of multiplying proofs of concept. Several members review the portfolio monthly or quarterly and run an "AI readiness check" on risk, GDPR and security before development; the report also asks for one submission channel, cost tracking per agent and a named person in charge of each agent. Some members already have several thousand agents in production, and Cigref found no standard governance model; the report gathers members' practices and does not measure results. [Cigref, 8 Dec 2026](https://www.cigref.fr/deploying-agentic-ai-at-scale-governance-architectures-and-operational-models) · [Cigref, full report (PDF), Dec 2026](https://www.cigref.fr/wp/wp-content/uploads/2026/12/Cigref-Agentic-AI-at-scale-December-2026.pdf)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#cigref-agentic-portfolio-governance) · [portfolio](portfolio.md) · [gate-review](gate-review.md) · [agents](agents.md) · [gouvernance](gouvernance.md) · [france](france.md)
+{ .aixpm-item__tags }
+
+</div>
+
+<div class="aixpm-item" id="2026-w50-google-gemini-agent-minis" data-aixpm-key="/editions/2026-w50/google-gemini-agent-minis/" data-aixpm-date="2026-12-11" data-aixpm-title="Google is opening its Gemini work agent to companies of every size, with AI coworkers that have their own email address." markdown>
+
+**Google is opening its Gemini work agent to companies of every size, with AI coworkers that have their own email address.** The phased global rollout began on 9 December on web and mobile; the agent keeps working in the cloud and connects to Microsoft 365, Teams, Jira, Salesforce and ServiceNow. New "minis", in preview, take on standing responsibilities: a team mini gets its own Workspace account, sees only what is shared with it, has a human owner and asks for approval before sensitive actions. Administrators can also enable Claude models, with OpenAI's to follow in preview; the descriptions are Google's own. [Google Cloud, 9 Dec 2026](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent) · [ITdaily, 9 Dec 2026](https://itdaily.com/blogs/software/google-gemini-agent-worldwide-rollout-businesses/)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#google-gemini-agent-minis) · [agents](agents.md) · [outil-emergent](outil-emergent.md) · [tool-gemini](tool-gemini.md) · [gouvernance](gouvernance.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w49-credit-agricole-secur-ia-agents" data-aixpm-key="/editions/2026-w49/credit-agricole-secur-ia-agents/" data-aixpm-date="2026-12-04" data-aixpm-title="Crédit Agricole lets its business teams build and share their own AI agents on an internal platform." markdown>
 

@@ -9,9 +9,18 @@ description: "Gate reviews, stop/go rules"
 
 *Gate reviews, stop/go rules*
 
-2 edition items · 4 archive articles · [all themes](index.md)
+3 edition items · 4 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w50-cigref-agentic-portfolio-governance" data-aixpm-key="/editions/2026-w50/cigref-agentic-portfolio-governance/" data-aixpm-date="2026-12-11" data-aixpm-title="France&#x27;s large-company CIOs recommend running AI agents as a short, regularly reviewed portfolio." markdown>
+
+**France's large-company CIOs recommend running AI agents as a short, regularly reviewed portfolio.** A Cigref working group led by the group CIOs of VINCI and LVMH advises taking a few use cases through to production instead of multiplying proofs of concept. Several members review the portfolio monthly or quarterly and run an "AI readiness check" on risk, GDPR and security before development; the report also asks for one submission channel, cost tracking per agent and a named person in charge of each agent. Some members already have several thousand agents in production, and Cigref found no standard governance model; the report gathers members' practices and does not measure results. [Cigref, 8 Dec 2026](https://www.cigref.fr/deploying-agentic-ai-at-scale-governance-architectures-and-operational-models) · [Cigref, full report (PDF), Dec 2026](https://www.cigref.fr/wp/wp-content/uploads/2026/12/Cigref-Agentic-AI-at-scale-December-2026.pdf)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#cigref-agentic-portfolio-governance) · [portfolio](portfolio.md) · [gate-review](gate-review.md) · [agents](agents.md) · [gouvernance](gouvernance.md) · [france](france.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w49-mercedes-hancock-agent-governance" data-aixpm-key="/editions/2026-w49/mercedes-hancock-agent-governance/" data-aixpm-date="2026-12-04" data-aixpm-title="Mercedes-Benz USA applies the same four checks to every agent instead of debating each use case." markdown>
 

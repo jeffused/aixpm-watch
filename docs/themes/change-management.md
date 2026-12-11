@@ -9,9 +9,18 @@ description: "Change management"
 
 *Change management*
 
-3 edition items · 33 archive articles · [all themes](index.md)
+4 edition items · 33 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w50-ey-agent-checking-burden" data-aixpm-key="/editions/2026-w50/ey-agent-checking-burden/" data-aixpm-date="2026-12-11" data-aixpm-title="EY finds 95% of employees use AI, but 58% say checking an agent&#x27;s work takes more effort than doing it." markdown>
+
+**EY finds 95% of employees use AI, but 58% say checking an agent's work takes more effort than doing it.** The 2026 Work Reimagined study surveyed 21,500 employees in more than 70 countries in August and September: 68% now use AI daily, against 23% in 2024, but only 35% have seen workflows redesigned alongside it. The Register reports that 46% understand their organisation's AI vision and strategy. The answers are self-reported, and EY sells the work redesign it recommends; the 58% and 46% figures were read in The Register, the others on EY's page. [EY, Work Reimagined 2026, 9 Dec 2026](https://www.ey.com/en_gl/insights/workforce/work-reimagined-survey) · [The Register, 9 Dec 2026](https://www.theregister.com/ai-and-ml/2026/12/09/ai-agents-promise-less-work-but-workers-beg-to-differ/5315621)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#ey-agent-checking-burden) · [survey](survey.md) · [friction-praticien](friction-praticien.md) · [agents](agents.md) · [change-management](change-management.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w48-la-poste-ai-union-agreement" data-aixpm-key="/editions/2026-w48/la-poste-ai-union-agreement/" data-aixpm-date="2026-11-27" data-aixpm-title="La Poste writes its AI rules into an agreement with four unions." markdown>
 

@@ -9,9 +9,18 @@ description: "Status reporting"
 
 *Status reporting*
 
-6 edition items · 11 archive articles · [all themes](index.md)
+7 edition items · 11 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w50-cio-pmo-beyond-reporting" data-aixpm-key="/editions/2026-w50/cio-pmo-beyond-reporting/" data-aixpm-date="2026-12-11" data-aixpm-title="As AI takes over status reporting, a PMO specialist argues the PMO must be judged on decisions." markdown>
+
+**As AI takes over status reporting, a PMO specialist argues the PMO must be judged on decisions.** In a CIO.com column, Laura Barnard describes a client CEO who could not get the information to decide, although the PMO sent dashboards, 16-page weekly reports and updates on 22 metrics; AI would only produce that report faster. Her advice is "Streamline first, then accelerate with AI": drop the reports nobody needs, train PMO staff to challenge what AI recommends, and involve them before an investment is approved and after the project closes. It is an opinion piece with an anonymous example and no data. [CIO.com, 7 Dec 2026](https://www.cio.com/article/4256916/if-ai-can-do-the-work-do-you-still-need-a-pmo.html)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#cio-pmo-beyond-reporting) · [pmo](pmo.md) · [reporting](reporting.md) · [decision-making](decision-making.md) · [analyse](analyse.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w46-kai-fu-lee-management-agents" data-aixpm-key="/editions/2026-w46/kai-fu-lee-management-agents/" data-aixpm-date="2026-11-10" data-aixpm-title="Kai-Fu Lee&#x27;s &quot;management agents&quot; check status reports against the underlying data." markdown>
 

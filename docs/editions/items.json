@@ -1,6 +1,246 @@
 {
 "items": [
 {
+"edition": "2026-w50",
+"label": "Week 50 (5–11 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-11",
+"id": "s1",
+"key": "/editions/2026-w50/s1/",
+"section": "summary",
+"title": "AI use at work is now almost universal in EY's survey, but only 35% of employees have seen workflows redesigned and 58% find checking agents more effort than doing the task.",
+"text": "",
+"tags": [],
+"sources": []
+},
+{
+"edition": "2026-w50",
+"label": "Week 50 (5–11 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-11",
+"id": "s2",
+"key": "/editions/2026-w50/s2/",
+"section": "summary",
+"title": "Control is moving into portfolio management: Cigref's large companies recommend fewer use cases, a readiness check and a named owner per agent, while US prosecutors say an AI policy alone is not enough.",
+"text": "",
+"tags": [],
+"sources": []
+},
+{
+"edition": "2026-w50",
+"label": "Week 50 (5–11 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-11",
+"id": "s3",
+"key": "/editions/2026-w50/s3/",
+"section": "summary",
+"title": "Google and Anthropic widened access to proactive work agents, although Anthropic's is not yet available in Europe.",
+"text": "",
+"tags": [],
+"sources": []
+},
+{
+"edition": "2026-w50",
+"label": "Week 50 (5–11 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-11",
+"id": "ey-agent-checking-burden",
+"key": "/editions/2026-w50/ey-agent-checking-burden/",
+"section": "enterprise",
+"title": "EY finds 95% of employees use AI, but 58% say checking an agent's work takes more effort than doing it.",
+"text": "The 2026 Work Reimagined study surveyed 21,500 employees in more than 70 countries in August and September: 68% now use AI daily, against 23% in 2024, but only 35% have seen workflows redesigned alongside it. The Register reports that 46% understand their organisation's AI vision and strategy. The answers are self-reported, and EY sells the work redesign it recommends; the 58% and 46% figures were read in The Register, the others on EY's page.",
+"tags": [
+"survey",
+"friction-praticien",
+"agents",
+"change-management"
+],
+"sources": [
+"EY, Work Reimagined 2026",
+"The Register"
+]
+},
+{
+"edition": "2026-w50",
+"label": "Week 50 (5–11 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-11",
+"id": "doj-ai-compliance-memo",
+"key": "/editions/2026-w50/doj-ai-compliance-memo/",
+"section": "enterprise",
+"title": "US prosecutors will ask companies what their AI was authorised to do, and a policy alone will not protect them.",
+"text": "A Justice Department memo of 3 December tells prosecutors how to evaluate compliance programmes at companies that develop, deploy or use AI. According to the law firm Crowell & Moring, they will look at who approved and supervised a system, whether independent staff can reconstruct its actions, whether it can be restricted or switched off, and whether managers rewarded bypassing controls. The memo creates no new legal obligation, and unexpected behaviour by an agent does not by itself establish criminal liability; the memo was read through the firm's alert.",
+"tags": [
+"regulation",
+"gouvernance",
+"enabler-ai-policy",
+"risque"
+],
+"sources": [
+"Crowell & Moring"
+]
+},
+{
+"edition": "2026-w50",
+"label": "Week 50 (5–11 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-11",
+"id": "jpmorgan-small-business-revenue",
+"key": "/editions/2026-w50/jpmorgan-small-business-revenue/",
+"section": "enterprise",
+"title": "US small businesses that use AI regularly grew their revenue and their costs together.",
+"text": "The JPMorganChase Institute analysed transaction data from about 124,000 firms: regular paying AI users earned about $47,000 more in the first year, or 4% of prior annual revenue, than firms that tried AI without using it regularly. By 18 months both revenue and expenses were roughly 7% higher, which the authors read as scaling up rather than cost-cutting. Firms aged eight years or more showed no statistically significant revenue gain; the data is observed rather than self-reported, but the comparison is not a controlled experiment.",
+"tags": [
+"roi-chiffre",
+"survey"
+],
+"sources": [
+"JPMorganChase Institute"
+]
+},
+{
+"edition": "2026-w50",
+"label": "Week 50 (5–11 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-11",
+"id": "accenture-uk-day-zero",
+"key": "/editions/2026-w50/accenture-uk-day-zero/",
+"section": "consulting",
+"title": "Accenture's UK chief says its teams now reach clients with 12 weeks of work already done.",
+"text": "Matt Prebble told City AM that a consultant's focus used to be the first 12 weeks at the client, whereas now \"We come on day zero with 12 weeks' work already done for our clients so that they can move faster.\" Accenture analysed the tasks in each role and redesigned many of them, and is moving from advice to teams that build software and process models inside clients; Prebble says it hired \"significantly more\" analysts and early-level apprentices this year than last, and calls AI used purely to cut costs unsustainable. These are the firm's own claims, with no client named and no figure for returns.",
+"tags": [
+"consulting-model",
+"juniors",
+"transformation-workforce",
+"corporate"
+],
+"sources": [
+"City AM"
+]
+},
+{
+"edition": "2026-w50",
+"label": "Week 50 (5–11 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-11",
+"id": "harbor-law-firm-ai-savings",
+"key": "/editions/2026-w50/harbor-law-firm-ai-savings/",
+"section": "consulting",
+"title": "Only 13% of corporate law departments have seen cost savings from their law firms' use of AI.",
+"text": "In Harbor's 23rd annual survey, 62% say it is too early to assess the effect and 31% see no measurable impact, while 47% expect to spend more on outside counsel, up from 37%. Clients are responding by keeping work in-house (79% of departments) and using alternative fee arrangements (71%). Harbor's Stacie Neeter says work that took 10 hours may now take six, but that AI \"hasn't fundamentally changed pricing yet\". Harbor sells services to the legal industry, and respondents could give several answers on AI impact.",
+"tags": [
+"consulting-model",
+"survey",
+"roi-chiffre"
+],
+"sources": [
+"Harbor"
+]
+},
+{
+"edition": "2026-w50",
+"label": "Week 50 (5–11 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-11",
+"id": "cigref-agentic-portfolio-governance",
+"key": "/editions/2026-w50/cigref-agentic-portfolio-governance/",
+"section": "pm",
+"title": "France's large-company CIOs recommend running AI agents as a short, regularly reviewed portfolio.",
+"text": "A Cigref working group led by the group CIOs of VINCI and LVMH advises taking a few use cases through to production instead of multiplying proofs of concept. Several members review the portfolio monthly or quarterly and run an \"AI readiness check\" on risk, GDPR and security before development; the report also asks for one submission channel, cost tracking per agent and a named person in charge of each agent. Some members already have several thousand agents in production, and Cigref found no standard governance model; the report gathers members' practices and does not measure results.",
+"tags": [
+"portfolio",
+"gate-review",
+"agents",
+"gouvernance",
+"france"
+],
+"sources": [
+"Cigref",
+"Cigref, full report (PDF)"
+]
+},
+{
+"edition": "2026-w50",
+"label": "Week 50 (5–11 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-11",
+"id": "cio-pmo-beyond-reporting",
+"key": "/editions/2026-w50/cio-pmo-beyond-reporting/",
+"section": "pm",
+"title": "As AI takes over status reporting, a PMO specialist argues the PMO must be judged on decisions.",
+"text": "In a CIO.com column, Laura Barnard describes a client CEO who could not get the information to decide, although the PMO sent dashboards, 16-page weekly reports and updates on 22 metrics; AI would only produce that report faster. Her advice is \"Streamline first, then accelerate with AI\": drop the reports nobody needs, train PMO staff to challenge what AI recommends, and involve them before an investment is approved and after the project closes. It is an opinion piece with an anonymous example and no data.",
+"tags": [
+"pmo",
+"reporting",
+"decision-making",
+"analyse"
+],
+"sources": [
+"CIO.com"
+]
+},
+{
+"edition": "2026-w50",
+"label": "Week 50 (5–11 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-11",
+"id": "google-gemini-agent-minis",
+"key": "/editions/2026-w50/google-gemini-agent-minis/",
+"section": "novelties",
+"title": "Google is opening its Gemini work agent to companies of every size, with AI coworkers that have their own email address.",
+"text": "The phased global rollout began on 9 December on web and mobile; the agent keeps working in the cloud and connects to Microsoft 365, Teams, Jira, Salesforce and ServiceNow. New \"minis\", in preview, take on standing responsibilities: a team mini gets its own Workspace account, sees only what is shared with it, has a human owner and asks for approval before sensitive actions. Administrators can also enable Claude models, with OpenAI's to follow in preview; the descriptions are Google's own.",
+"tags": [
+"agents",
+"outil-emergent",
+"tool-gemini",
+"gouvernance"
+],
+"sources": [
+"Google Cloud",
+"ITdaily"
+]
+},
+{
+"edition": "2026-w50",
+"label": "Week 50 (5–11 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-11",
+"id": "anthropic-claude-duet-launch",
+"key": "/editions/2026-w50/anthropic-claude-duet-launch/",
+"section": "novelties",
+"title": "Anthropic launched Claude Duet, an agent that starts work without being asked, but not yet in Europe.",
+"text": "Out of research preview since 10 December, Duet checks connected tools such as email and calendar, sends a morning brief and prepares drafts, slides or prototypes for review. Anthropic says it now asks about a third less often before routine work and still seeks approval for higher-risk actions such as payments and deletions. It is open to Pro, Max, Ultra and Team plans in more than 150 countries; the EEA, the UK and Switzerland are to come next, with no date given, and Enterprise customers can request a private beta.",
+"tags": [
+"agents",
+"outil-emergent",
+"tool-claude",
+"meetings"
+],
+"sources": [
+"Anthropic",
+"The Decoder"
+]
+},
+{
+"edition": "2026-w50",
+"label": "Week 50 (5–11 Dec 2026)",
+"type": "weekly",
+"date": "2026-12-11",
+"id": "openai-anthropic-encryption-weaknesses",
+"key": "/editions/2026-w50/openai-anthropic-encryption-weaknesses/",
+"section": "novelties",
+"title": "OpenAI and Anthropic say unreleased models helped reveal weaknesses in internet encryption.",
+"text": "In a joint statement on 5 December, the two labs say researchers testing unreleased models separately found weaknesses in some of the cryptography that protects the internet, that there is no immediate threat to the public, and that post-quantum standards are not affected. Both are bringing their own migration to those standards forward to the first half of 2027. The US NSA has told operators of national security systems to speed up their own move, and eight technology companies urged organisations to do the same; the methods are not published, so the findings cannot be checked independently.",
+"tags": [
+"risque",
+"enabler-confidentialite"
+],
+"sources": [
+"OpenAI, joint statement with Anthropic",
+"The Hacker News"
+]
+},
+{
 "edition": "2026-w49",
 "label": "Week 49 (28 Nov–4 Dec 2026)",
 "type": "weekly",

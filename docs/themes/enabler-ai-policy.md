@@ -9,9 +9,18 @@ description: "Corporate AI policy, allowed tools, budgets"
 
 *Corporate AI policy, allowed tools, budgets*
 
-3 edition items · 5 archive articles · [all themes](index.md)
+4 edition items · 5 archive articles · [all themes](index.md)
 
 ## Edition items
+
+<div class="aixpm-item" id="2026-w50-doj-ai-compliance-memo" data-aixpm-key="/editions/2026-w50/doj-ai-compliance-memo/" data-aixpm-date="2026-12-11" data-aixpm-title="US prosecutors will ask companies what their AI was authorised to do, and a policy alone will not protect them." markdown>
+
+**US prosecutors will ask companies what their AI was authorised to do, and a policy alone will not protect them.** A Justice Department memo of 3 December tells prosecutors how to evaluate compliance programmes at companies that develop, deploy or use AI. According to the law firm Crowell & Moring, they will look at who approved and supervised a system, whether independent staff can reconstruct its actions, whether it can be restricted or switched off, and whether managers rewarded bypassing controls. The memo creates no new legal obligation, and unexpected behaviour by an agent does not by itself establish criminal liability; the memo was read through the firm's alert. [Crowell & Moring, 7 Dec 2026](https://www.crowell.com/en/insights/client-alerts/under-new-corporate-compliance-guidance-prosecutors-will-assess-companies-ai-guardrails-oversight-and-controls)
+
+[Week 50 (5–11 Dec 2026)](../editions/2026-w50.md#doj-ai-compliance-memo) · [regulation](regulation.md) · [gouvernance](gouvernance.md) · [enabler-ai-policy](enabler-ai-policy.md) · [risque](risque.md)
+{ .aixpm-item__tags }
+
+</div>
 
 <div class="aixpm-item" id="2026-w49-esma-ai-supervisory-action" data-aixpm-key="/editions/2026-w49/esma-ai-supervisory-action/" data-aixpm-date="2026-12-04" data-aixpm-title="EU securities supervisors will review how investment firms govern their AI in 2027." markdown>
 
